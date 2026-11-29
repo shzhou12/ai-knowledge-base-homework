@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261129-001",
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-11-29T16:39:08.870994+00:00",
+  "collected_at": "2026-11-29T16:39:08.870994+00:00",
+  "summary": "该内容指出 Google Antigravity 的 ACP（Agent Communication Protocol）在使用 custom-agent 时，每个 token 消耗的配额是标准情况的 4 倍，揭示了自定义代理在配额计费上的显著开销。这一发现对使用该平台的开发者具有成本优化和资源规划价值。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-29T16:40:00.986246+00:00"
+}

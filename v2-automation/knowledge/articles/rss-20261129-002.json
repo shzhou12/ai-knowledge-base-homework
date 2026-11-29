@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261129-002",
+  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-11-29T16:39:08.871028+00:00",
+  "collected_at": "2026-11-29T16:39:08.871028+00:00",
+  "summary": "该内容报道了 Hugging Face 平台上带有隐藏恶意软件的 GGUF 格式 LLM 模型已感染 2400 名受害者，揭示了开源模型分发中的供应链安全风险。核心价值在于提醒开发者和用户在使用第三方模型时需加强安全审查与验证。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-29T16:40:00.986277+00:00"
+}
