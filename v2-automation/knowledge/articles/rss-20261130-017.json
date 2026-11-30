@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261130-017",
+  "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35363",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T20:41:50.255426+00:00",
+  "collected_at": "2026-11-30T20:41:50.255426+00:00",
+  "summary": "该论文提出了一种利用知识图谱引导本地LLM智能体解释智能家居中时间行为的方法，通过知识图谱提供结构化上下文，增强LLM对用户行为模式的理解与推理能力。其价值在于结合知识图谱与本地LLM，提升智能家居场景下行为解释的准确性和隐私保护。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T20:42:41.810157+00:00"
+}

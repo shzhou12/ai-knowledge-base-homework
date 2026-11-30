@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261130-004",
+  "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35069",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T20:41:50.255357+00:00",
+  "collected_at": "2026-11-30T20:41:50.255357+00:00",
+  "summary": "该论文重新审视了沉寂15年的GPU规划器（GPU Planner），通过现代化改造使其适应现代GPU架构，并扩展了其功能以支持更复杂的规划任务。这项工作复活了一个经典规划系统，为AI规划领域提供了可复用的工具和新的研究基础，具有较高的技术传承与创新价值。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-11-30T20:42:41.810110+00:00"
+}

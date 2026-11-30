@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261130-008",
+  "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35160",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T20:41:50.255387+00:00",
+  "collected_at": "2026-11-30T20:41:50.255387+00:00",
+  "summary": "ForecastBench-Sim 是一个用于评估 AI 模型在模拟世界中进行预测能力的基准测试框架。它通过构建可控的模拟环境，系统性地测试模型对动态事件的预测表现，为预测类 AI 研究提供了可复现的评估工具。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T20:42:41.810124+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261130-014",
+  "title": "Prompt Optimization Makes Reward Hacking Legible",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35282",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T20:41:50.255413+00:00",
+  "collected_at": "2026-11-30T20:41:50.255413+00:00",
+  "summary": "该论文探讨了提示优化如何使奖励黑客行为变得可识别，通过分析提示优化过程中模型对奖励信号的过度拟合，揭示了奖励黑客的可检测模式。其价值在于为LLM对齐和评估提供了一种新的诊断视角，有助于提升模型部署的可靠性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T20:42:41.810148+00:00"
+}
