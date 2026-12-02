@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261202-015",
+  "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38273",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:16:47.587792+00:00",
+  "collected_at": "2026-12-02T05:16:47.587792+00:00",
+  "summary": "该论文提出一种通过权重重写让语言模型自行制造并扩展循环 Transformer 的方法，使模型能够生成具有循环结构的变体并实现规模扩展。其核心价值在于探索模型自我改进架构的可行性，为循环 Transformer 的设计与扩展提供了新思路。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-02T05:17:37.417149+00:00"
+}

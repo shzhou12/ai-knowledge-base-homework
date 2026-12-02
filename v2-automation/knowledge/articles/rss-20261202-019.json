@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261202-019",
+  "title": "Searching Beyond the Data: Value-Function Exploitation and the Cost of Staying on Support in MOBA Drafting",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38323",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:16:47.587812+00:00",
+  "collected_at": "2026-12-02T05:16:47.587812+00:00",
+  "summary": "该论文研究MOBA游戏选人阶段的决策问题，提出价值函数利用与保持支持的成本之间的权衡，分析超越数据分布搜索策略的收益与风险。核心贡献在于形式化选人中的探索-利用困境，为游戏AI和序列决策提供理论指导。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-02T05:17:37.417161+00:00"
+}

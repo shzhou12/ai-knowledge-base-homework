@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261202-009",
+  "title": "What Is a Simulated Respondent Worth? Stretching Survey Budgets with Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38214",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:16:47.587765+00:00",
+  "collected_at": "2026-12-02T05:16:47.587765+00:00",
+  "summary": "该论文探讨使用语言模型生成模拟受访者来替代真实调查样本，以降低调查成本并扩展预算。研究评估了模拟受访者在调查中的价值与局限性，为调查方法学提供了基于LLM的低成本替代方案。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-02T05:17:37.417113+00:00"
+}

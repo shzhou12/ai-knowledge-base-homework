@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261202-020",
+  "title": "Drafting for the Players: Player-Aware Values and Proposals for MOBA Draft Search",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38325",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:16:47.587817+00:00",
+  "collected_at": "2026-12-02T05:16:47.587817+00:00",
+  "summary": "该论文针对MOBA游戏中的选秀（draft）阶段，提出了一种考虑玩家个体特征的搜索方法，通过建模玩家偏好与能力来优化英雄选择与禁用策略。其核心价值在于将玩家因素纳入选秀决策，提升了搜索提案的实用性和个性化水平，对游戏AI与多智能体决策有参考意义。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-02T05:17:37.417164+00:00"
+}

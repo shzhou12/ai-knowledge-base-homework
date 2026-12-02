@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261202-004",
+  "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38107",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:16:47.587732+00:00",
+  "collected_at": "2026-12-02T05:16:47.587732+00:00",
+  "summary": "该论文提出了一种自改进的分子织机框架，将3D物理模型与属性模型相结合，用于分子设计与性质预测。其核心价值在于通过自改进机制迭代优化分子表示，提升物理模拟与属性预测的协同效果，为计算化学和药物发现提供新思路。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-02T05:17:37.417098+00:00"
+}

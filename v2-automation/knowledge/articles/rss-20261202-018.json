@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261202-018",
+  "title": "Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38305",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:16:47.587806+00:00",
+  "collected_at": "2026-12-02T05:16:47.587806+00:00",
+  "summary": "该论文提出利用LLM智能体引导多方利益相关者谈判，以食品安全案例为背景，旨在达成平衡的解决方案。核心价值在于将大语言模型应用于复杂多方协商场景，展示了智能体在协调不同立场、促进共识方面的潜力。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "multi-agent",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-02T05:17:37.417159+00:00"
+}

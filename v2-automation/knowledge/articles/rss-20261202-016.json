@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261202-016",
+  "title": "LLM Judges Can Encode More About Summary Quality Than Their Scores Report",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38282",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-02T05:16:47.587797+00:00",
+  "collected_at": "2026-12-02T05:16:47.587797+00:00",
+  "summary": "该论文探讨了大型语言模型（LLM）作为评判者（LLM Judges）在评估摘要质量时，其内部表示所编码的信息量超过其最终输出的单一分数。研究发现，通过分析LLM评判者的隐藏状态或概率分布，可以提取出关于摘要质量的更丰富、多维度的信号，从而提升评估的细粒度和可靠性。这项工作为LLM评估方法的设计提供了新视角，并展示了利用模型内部信息改进自动评估的潜力。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-02T05:17:37.417152+00:00"
+}
