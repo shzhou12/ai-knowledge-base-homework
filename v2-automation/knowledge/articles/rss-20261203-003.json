@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-003",
+  "title": "Language models as blind estimators of real-world health data",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02538",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:41:11.789810+00:00",
+  "collected_at": "2026-12-03T09:41:11.789810+00:00",
+  "summary": "该论文探讨了语言模型作为盲估计器在缺乏直接观测数据的情况下，从文本中推断真实世界健康数据（如疾病流行率）的能力。研究表明，LLM 能够利用其预训练知识进行零样本估计，为公共卫生监测提供了一种低成本、可扩展的补充方法，但准确性受模型规模和提示设计影响。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:41:53.047163+00:00"
+}

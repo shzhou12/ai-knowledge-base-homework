@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-012",
+  "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02770",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:41:11.789861+00:00",
+  "collected_at": "2026-12-03T09:41:11.789861+00:00",
+  "summary": "该论文提出 EvidenceTree，一个用于自适应科学智能体的可审计确认框架，旨在通过结构化证据树记录智能体的决策依据，增强其透明性和可验证性。其核心价值在于为科学场景中的智能体提供可追溯的确认机制，提升结果的可信度与可审计性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:41:53.047195+00:00"
+}

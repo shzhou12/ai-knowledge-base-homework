@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-018",
+  "title": "LLM-Compiled Wiki versus RAG for Classroom Question Answering",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02851",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:41:11.789886+00:00",
+  "collected_at": "2026-12-03T09:41:11.789886+00:00",
+  "summary": "该论文比较了两种基于大语言模型的课堂问答方案：LLM编译的Wiki与检索增强生成（RAG）。研究通过实验评估两者在课堂场景下的问答效果，为教育领域选择合适的技术路线提供了实证依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "rag",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:41:53.047212+00:00"
+}

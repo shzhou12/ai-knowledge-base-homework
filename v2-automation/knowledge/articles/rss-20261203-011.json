@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-011",
+  "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02758",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:41:11.789855+00:00",
+  "collected_at": "2026-12-03T09:41:11.789855+00:00",
+  "summary": "该论文提出了一种基于遥测数据的评估方法，用于评估设备端计算机使用代理（Computer-Using Agents）的性能，超越了传统的二元基准测试。其核心价值在于通过真实遥测数据提供更细粒度和场景化的评估，从而更准确地反映代理在实际部署中的表现。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:41:53.047192+00:00"
+}

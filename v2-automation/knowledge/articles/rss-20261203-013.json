@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261203-013",
+  "title": "Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02810",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:41:11.789865+00:00",
+  "collected_at": "2026-12-03T09:41:11.789865+00:00",
+  "summary": "Track-It 是一个开源工具包，用于同步采集多模态数据（如视频、音频、传感器等）、进行标注以及人脸匿名化处理。其核心价值在于为需要多模态数据的研究与应用提供一体化、可复现的流水线，降低数据采集与隐私处理的工程门槛。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "audio",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:41:53.047199+00:00"
+}

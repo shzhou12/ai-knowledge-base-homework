@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261203-006",
+  "title": "Detecting Abliteration as a Projection of the Base Weights",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02704",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:41:11.789832+00:00",
+  "collected_at": "2026-12-03T09:41:11.789832+00:00",
+  "summary": "该论文提出了一种检测模型“消融”（abliteration）的方法，通过将消融后的权重投影到基础权重上来识别安全对齐是否被移除。其核心价值在于为模型安全审计提供了一种有效的技术手段，有助于防止恶意微调绕过安全限制。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-03T09:41:53.047173+00:00"
+}

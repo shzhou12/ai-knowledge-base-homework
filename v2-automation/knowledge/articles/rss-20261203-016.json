@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-016",
+  "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.02844",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T09:41:11.789877+00:00",
+  "collected_at": "2026-12-03T09:41:11.789877+00:00",
+  "summary": "该论文探讨了在上下文环境中，通过策略设计引导智能体行为来保护用户安全的护栏机制。核心价值在于提出了一种结合策略设计的智能体行为护栏方法，以提升AI系统在具体应用场景中的安全性和用户保护能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T09:41:53.047207+00:00"
+}
