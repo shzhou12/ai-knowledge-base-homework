@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261204-020",
+  "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04775",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:34:31.988358+00:00",
+  "collected_at": "2026-12-04T16:34:31.988358+00:00",
+  "summary": "该论文提出PsyCogSim框架，基于认知模型构建合成患者模拟器，用于生成精神病学访谈记录，并评估其质量。其价值在于为精神科访谈训练和评估提供可扩展、隐私安全的合成数据生成方法，推动AI在心理健康领域的应用。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:35:10.386299+00:00"
+}

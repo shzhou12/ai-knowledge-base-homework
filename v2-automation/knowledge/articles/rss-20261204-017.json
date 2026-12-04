@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261204-017",
+  "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04598",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:34:31.988349+00:00",
+  "collected_at": "2026-12-04T16:34:31.988349+00:00",
+  "summary": "该论文提出 AudioAgentBench，一个用于评估多轮语音代理在真实世界任务中表现的基准测试框架。其核心价值在于填补了语音交互场景下多轮代理能力评估的空白，为语音 AI 代理的研发与部署提供了标准化衡量工具。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "audio"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:35:10.386293+00:00"
+}

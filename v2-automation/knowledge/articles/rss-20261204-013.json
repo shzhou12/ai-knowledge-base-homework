@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261204-013",
+  "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04583",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:34:31.988338+00:00",
+  "collected_at": "2026-12-04T16:34:31.988338+00:00",
+  "summary": "该论文研究在切换最大加（switched max-plus）模型上实现可迁移的神经调度方法，旨在利用神经网络学习调度策略并提升跨不同系统配置的泛化能力。其核心价值在于为复杂离散事件系统的调度问题提供一种可迁移的神经求解方案，减少对特定实例的重新训练需求。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-04T16:35:10.386284+00:00"
+}

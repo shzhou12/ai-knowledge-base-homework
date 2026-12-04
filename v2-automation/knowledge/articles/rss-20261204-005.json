@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261204-005",
+  "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04372",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:34:31.988269+00:00",
+  "collected_at": "2026-12-04T16:34:31.988269+00:00",
+  "summary": "该论文探讨了人工智能与人类在数学领域贡献中知识压缩与复用的机制，分析了AI模型如何通过压缩数学知识实现高效推理与迁移，以及人类数学家如何复用已有知识推动创新。研究为理解AI在数学推理中的知识表示与重用提供了理论框架，对提升LLM的数学推理能力具有参考价值。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "llm",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-04T16:35:10.386265+00:00"
+}

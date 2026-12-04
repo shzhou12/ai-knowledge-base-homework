@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261204-008",
+  "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04464",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:34:31.988322+00:00",
+  "collected_at": "2026-12-04T16:34:31.988322+00:00",
+  "summary": "该论文提出 ORGWorld，一个用于评估 AI 智能体在真实公司环境中作为协作同事表现的基准测试框架。它构建了模拟企业组织结构的任务场景，考察智能体在分工协作、工具使用和长期任务执行中的能力。其价值在于填补了现有基准对多智能体职场协作评估的空白，为智能体落地企业应用提供可量化的评测标准。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:35:10.386271+00:00"
+}

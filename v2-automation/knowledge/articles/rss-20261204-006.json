@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261204-006",
+  "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04420",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:34:31.988312+00:00",
+  "collected_at": "2026-12-04T16:34:31.988312+00:00",
+  "summary": "该论文探讨了通用对齐（universal alignment）的不可能性，论证了在多样化人类价值观下实现一个对所有个体都普遍对齐的AI系统存在根本性限制，并分析了必须牺牲的权衡（如某些群体的偏好或效率）。其价值在于为AI对齐研究提供了理论边界，促使社区反思对齐目标的可行性与伦理取舍。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-04T16:35:10.386267+00:00"
+}

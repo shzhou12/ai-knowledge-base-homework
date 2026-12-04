@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261204-016",
+  "title": "A Game-Integrated On-Device Gaming Assistant",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04595",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:34:31.988346+00:00",
+  "collected_at": "2026-12-04T16:34:31.988346+00:00",
+  "summary": "该论文提出了一种集成在游戏中的设备端游戏助手，利用设备本地计算能力提供实时辅助。其核心价值在于将AI助手直接嵌入游戏环境，减少对云端的依赖，提升响应速度和隐私保护。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:35:10.386291+00:00"
+}

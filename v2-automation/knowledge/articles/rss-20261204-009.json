@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261204-009",
+  "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04470",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:34:31.988325+00:00",
+  "collected_at": "2026-12-04T16:34:31.988325+00:00",
+  "summary": "该论文提出 TagOut 方法，用于安全地限制 AI 代理可调用的工具，避免因过度拒绝而影响正常功能，同时防止代理做出虚假承诺。其核心价值在于在保障安全性的前提下维持代理的可用性和可信度，为代理工具权限管理提供了新思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "security",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:35:10.386273+00:00"
+}

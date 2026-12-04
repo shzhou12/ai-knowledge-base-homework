@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261204-014",
+  "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.04590",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-04T16:34:31.988341+00:00",
+  "collected_at": "2026-12-04T16:34:31.988341+00:00",
+  "summary": "该论文针对MCP（Model Context Protocol）工作流中共享和缓存读取的审计问题，提出了一种追踪机制来识别哪个读取操作提供了特定回复。其核心价值在于增强MCP工作流的可审计性和透明度，有助于调试和验证基于LLM的代理工具调用过程。",
+  "score": 7,
+  "tags": [
+    "mcp",
+    "agent",
+    "tool-use",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T16:35:10.386286+00:00"
+}
