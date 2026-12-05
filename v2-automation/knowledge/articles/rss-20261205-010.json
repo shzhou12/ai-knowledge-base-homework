@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261205-010",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/voice-code-bench",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-05T16:43:45.058562+00:00",
+  "collected_at": "2026-12-05T16:43:45.058562+00:00",
+  "summary": "Hugging Face 的 Open ASR Leaderboard 新增 Voice Code Bench 基准，用于评估语音识别模型在代码相关语音内容上的表现。该基准填补了通用 ASR 评测在编程术语、代码片段和开发者语音场景上的空白，为语音转代码、开发者工具等应用提供了更贴近实际的评测维度。",
+  "score": 7,
+  "tags": [
+    "audio",
+    "evaluation",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T16:44:26.986004+00:00"
+}

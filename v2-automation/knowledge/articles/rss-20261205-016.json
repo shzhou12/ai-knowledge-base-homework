@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261205-016",
+  "title": "Evaluating agents entirely on the Hub",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-05T16:43:45.058577+00:00",
+  "collected_at": "2026-12-05T16:43:45.058577+00:00",
+  "summary": "该博客介绍了 Hugging Face Hub 上新增的智能体评估功能，支持在 Hub 上直接对 AI 智能体进行端到端评测。核心价值在于提供标准化、可复现的评估流程，降低智能体开发者的评测门槛并促进结果对比。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T16:44:26.986019+00:00"
+}

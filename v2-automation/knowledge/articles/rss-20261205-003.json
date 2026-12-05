@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261205-003",
+  "title": "Intellectual Debt After Generative AI",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-05T16:43:43.976216+00:00",
+  "collected_at": "2026-12-05T16:43:43.976216+00:00",
+  "summary": "文章探讨了生成式AI（如大型语言模型）在软件开发中带来的“智力债务”问题，即开发者过度依赖AI生成代码而忽视对底层逻辑的理解，导致系统维护和调试成本增加。其价值在于提醒团队在享受AI效率提升的同时，需建立代码审查、知识传递和可解释性机制，以平衡短期产出与长期技术健康。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "code-generation",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T16:44:26.985989+00:00"
+}

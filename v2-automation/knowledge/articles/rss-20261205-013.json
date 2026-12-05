@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261205-013",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-05T16:43:45.058570+00:00",
+  "collected_at": "2026-12-05T16:43:45.058570+00:00",
+  "summary": "Granite Docling V2 是 Hugging Face 发布的紧凑型视觉-语言模型，专为端到端文档转换设计，能够直接将文档图像转换为结构化格式。其核心价值在于以较小的模型规模实现高效的文档理解与转换，降低了部署门槛，适合资源受限场景下的文档处理任务。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T16:44:26.986013+00:00"
+}

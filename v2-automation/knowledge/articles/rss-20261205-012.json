@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261205-012",
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-05T16:43:45.058567+00:00",
+  "collected_at": "2026-12-05T16:43:45.058567+00:00",
+  "summary": "Hugging Face 发布 2026 年秋季开源生态报告，系统梳理了模型、数据集与工具链的增长趋势及社区活跃度。该报告为开发者把握开源 AI 技术演进方向、选型与生态参与提供了数据驱动的参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T16:44:26.986008+00:00"
+}
