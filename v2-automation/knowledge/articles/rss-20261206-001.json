@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261206-001",
+  "title": "The bitter lesson for agent memory",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-06T16:44:25.961125+00:00",
+  "collected_at": "2026-12-06T16:44:25.961125+00:00",
+  "summary": "文章探讨了AI智能体记忆机制中的'苦涩教训'，指出当前基于检索增强生成（RAG）和复杂记忆架构的方法可能并非最优，而随着模型能力提升，简单的端到端学习方式可能更有效。该分析为智能体记忆设计提供了反思性视角，具有较高的技术讨论价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-06T16:45:05.410780+00:00"
+}
