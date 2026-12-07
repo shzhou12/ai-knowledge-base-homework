@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-010",
+  "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06375",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T21:15:43.073374+00:00",
+  "collected_at": "2026-12-07T21:15:43.073374+00:00",
+  "summary": "该论文受大脑海马体-新皮层记忆机制启发，提出Nomi-Mem稀疏-稠密记忆自组织框架，用于增强LLM智能体的长期记忆能力。其核心价值在于通过仿生记忆结构实现高效的信息存储与检索，提升智能体在复杂任务中的持续学习与上下文适应能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T21:16:26.396140+00:00"
+}

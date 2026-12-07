@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261207-015",
+  "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06435",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T21:15:43.073397+00:00",
+  "collected_at": "2026-12-07T21:15:43.073397+00:00",
+  "summary": "该论文研究如何利用混合专家（MoE）模型中学习到的路由模式来优化推理效率，通过分析路由决策的规律性，提出减少计算开销的推理策略。其价值在于提升大规模MoE模型在实际部署中的推理速度与资源利用率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-07T21:16:26.396161+00:00"
+}

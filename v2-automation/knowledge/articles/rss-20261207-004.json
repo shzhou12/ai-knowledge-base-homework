@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-004",
+  "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06323",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T21:15:43.073308+00:00",
+  "collected_at": "2026-12-07T21:15:43.073308+00:00",
+  "summary": "该论文探讨了基于LLM的个性化智能体在隐式偏好更新场景下的失败模式，分析了现有方法难以动态适应用户偏好变化的原因。其价值在于揭示了偏好建模的关键挑战，为设计更鲁棒的个性化智能体提供了方向。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T21:16:26.396121+00:00"
+}

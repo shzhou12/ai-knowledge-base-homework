@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-006",
+  "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06334",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T21:15:43.073348+00:00",
+  "collected_at": "2026-12-07T21:15:43.073348+00:00",
+  "summary": "该论文提出结构化工作流优化（SWO）方法，旨在提升AI智能体的自我改进能力。通过将智能体的工作流建模为结构化组件并优化其组合与参数，SWO使智能体能够在执行任务中持续自我完善，为构建更鲁棒、可进化的自主智能体提供了新思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T21:16:26.396127+00:00"
+}

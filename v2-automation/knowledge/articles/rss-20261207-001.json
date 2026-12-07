@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261207-001",
+  "title": "NSA weighing restrictions on AI-powered cryptography work",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-07T21:15:42.958958+00:00",
+  "collected_at": "2026-12-07T21:15:42.958958+00:00",
+  "summary": "美国国家安全局（NSA）正在考虑对AI驱动的密码学工作进行限制，涉及AI在密码分析、漏洞发现等安全敏感领域的应用。该政策动向反映了AI技术与国家安全之间的张力，对AI安全研究和密码学社区具有重要影响。",
+  "score": 7,
+  "tags": [
+    "security",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T21:16:26.396098+00:00"
+}

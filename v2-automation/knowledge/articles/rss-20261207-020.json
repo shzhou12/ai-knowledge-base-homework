@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-020",
+  "title": "Foundation Modeling for Payment Intelligence",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06555",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T21:15:43.073430+00:00",
+  "collected_at": "2026-12-07T21:15:43.073430+00:00",
+  "summary": "该论文探讨了面向支付智能的基础模型构建，旨在利用大规模预训练模型提升支付领域的欺诈检测、风险管理和个性化服务等任务。其核心价值在于将基础模型范式引入金融支付场景，为支付数据的统一表征与多任务学习提供了新思路。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T21:16:26.396176+00:00"
+}
