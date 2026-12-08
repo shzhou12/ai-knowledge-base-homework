@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261208-004",
+  "title": "State Tokens for Learning Agents: Steering Values After Training",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08012",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T19:56:45.352747+00:00",
+  "collected_at": "2026-12-08T19:56:45.352747+00:00",
+  "summary": "该论文提出“状态令牌”（State Tokens）机制，用于在学习型智能体训练完成后对其价值取向进行引导与调整，避免重新训练。其核心价值在于为智能体行为对齐与价值调控提供了一种轻量、可后置干预的方法，提升了部署阶段的灵活性与可控性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "fine-tuning",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-08T19:57:26.590290+00:00"
+}

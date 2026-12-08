@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261208-014",
+  "title": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08291",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T19:56:45.352791+00:00",
+  "collected_at": "2026-12-08T19:56:45.352791+00:00",
+  "summary": "该论文提出LLM智能体的资产生命周期管理框架，涵盖何时编写、修订和退役知识资产（如提示、工具、记忆），以优化智能体性能与资源效率。其价值在于为LLM智能体的长期维护和动态环境适应提供系统化方法论，提升可靠性与可持续性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-08T19:57:26.590325+00:00"
+}

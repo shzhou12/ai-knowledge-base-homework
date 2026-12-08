@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261208-007",
+  "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08225",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T19:56:45.352767+00:00",
+  "collected_at": "2026-12-08T19:56:45.352767+00:00",
+  "summary": "该论文提出 Riemann Proof Atlas，用于组织对一项面向 Mathlib 中黎曼猜想的 Lean 4 形式化开发进行分布式人工审计。其核心价值在于将形式化证明的验证从依赖少数专家转变为可扩展的众包协作审计流程，提升大规模数学形式化项目的可信度与可审查性。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation",
+    "code-generation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-08T19:57:26.590306+00:00"
+}

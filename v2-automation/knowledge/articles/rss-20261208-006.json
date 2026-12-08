@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261208-006",
+  "title": "Answer Set Programs with Intensional Functions and Aggregates",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08207",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T19:56:45.352763+00:00",
+  "collected_at": "2026-12-08T19:56:45.352763+00:00",
+  "summary": "该论文研究带内涵函数（intensional functions）与聚合（aggregates）的 Answer Set Programming（ASP）语言扩展，探讨其形式语义、表达能力与求解方法。其价值在于提升 ASP 对复杂知识表示与组合优化问题的建模能力，为逻辑编程与知识推理研究提供更丰富的理论工具。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-08T19:57:26.590303+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261208-015",
+  "title": "Stress-Testing RL-based Capability Elicitation with Randomized Underperformance",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08317",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T19:56:45.352794+00:00",
+  "collected_at": "2026-12-08T19:56:45.352794+00:00",
+  "summary": "该论文研究基于强化学习的能力激发方法，通过引入随机化表现不佳（Randomized Underperformance）进行压力测试，以评估模型在对抗性条件下的能力激发效果。其价值在于揭示了RL能力激发方法的鲁棒性边界，为AI安全评估和模型能力测试提供了新的压力测试框架。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "security",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-08T19:57:26.590327+00:00"
+}
