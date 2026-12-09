@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261209-020",
+  "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11983",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T22:58:39.056801+00:00",
+  "collected_at": "2026-12-09T22:58:39.056801+00:00",
+  "summary": "该论文系统研究了大型语言模型（LLM）内部表示是否能预测和揭示幻觉现象，通过预测性分析、几何结构分析和干预实验三类证据进行验证。研究发现内部表示中蕴含可用于检测幻觉的信号，并可通过干预手段影响幻觉的产生，为幻觉检测与缓解提供了新的机制性视角。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-09T22:59:17.011653+00:00"
+}

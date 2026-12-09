@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261209-006",
+  "title": "Local LLM development is here?",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-09T22:58:38.820038+00:00",
+  "collected_at": "2026-12-09T22:58:38.820038+00:00",
+  "summary": "该内容来自 Hacker News 最佳榜单，标题为“Local LLM development is here?”，探讨本地大语言模型开发的现状与可行性。核心价值在于引发对本地 LLM 开发工具链、部署门槛及实际应用场景的讨论，可能涉及隐私、成本与性能权衡。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T22:59:17.011607+00:00"
+}

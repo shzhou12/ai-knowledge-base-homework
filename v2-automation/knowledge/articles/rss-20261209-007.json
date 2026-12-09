@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261209-007",
+  "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11759",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T22:58:39.056700+00:00",
+  "collected_at": "2026-12-09T22:58:39.056700+00:00",
+  "summary": "该论文针对医疗领域LLM的可信度问题，构建了一个基准测试框架，系统评估临床安全性、共情能力和谄媚倾向（sycophancy）。其价值在于为医疗LLM的部署提供了多维度的量化评估标准，有助于识别和缓解临床场景中的潜在风险。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T22:59:17.011610+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261209-005",
+  "title": "State of AI, 2026",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://openrouter.ai/state-of-ai/2026",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-09T22:58:38.820033+00:00",
+  "collected_at": "2026-12-09T22:58:38.820033+00:00",
+  "summary": "《State of AI, 2026》是 Hacker News 上的一篇年度综述，系统梳理了 2026 年 AI 领域的关键进展与趋势。文章涵盖大模型能力演进、智能体（Agent）落地、多模态融合及部署实践等核心议题，为技术从业者提供了全景式参考与方向性判断。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "agent",
+    "multi-agent",
+    "deployment",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T22:59:17.011604+00:00"
+}

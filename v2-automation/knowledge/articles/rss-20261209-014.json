@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261209-014",
+  "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11870",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T22:58:39.056774+00:00",
+  "collected_at": "2026-12-09T22:58:39.056774+00:00",
+  "summary": "该研究系统评估了大语言模型（LLM）作为无人机（UAV）飞控核心的能力边界，通过设计多层级任务（如指令理解、路径规划、实时控制）揭示LLM在动态物理环境中的性能上限与失效模式。其价值在于为LLM在具身智能与安全关键场景的部署提供了实证性边界参考，并指出了模型规模、推理延迟与任务复杂度之间的权衡关系。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "evaluation",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T22:59:17.011635+00:00"
+}

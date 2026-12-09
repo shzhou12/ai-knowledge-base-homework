@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261209-008",
+  "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11765",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T22:58:39.056740+00:00",
+  "collected_at": "2026-12-09T22:58:39.056740+00:00",
+  "summary": "该论文研究了在受限交互条件下，基于智能体的 RTL 优化方法，通过证据审计的方式评估候选方案并分析物理设计结果。其核心价值在于提出了一种可审计的智能体驱动优化框架，为硬件设计自动化中的决策可信度提供了实证依据。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "code-generation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-09T22:59:17.011613+00:00"
+}
