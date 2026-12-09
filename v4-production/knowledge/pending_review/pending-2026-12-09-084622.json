@@ -1,0 +1,207 @@
+{
+  "timestamp": "2026-12-09-084622",
+  "iterations_used": 2,
+  "max_iterations": 2,
+  "last_feedback": "[弱项: technical_depth, originality, summary_quality] 【总体判断】条目结构完整、主题相关性强，但摘要普遍停留在“复述 description + 泛化推测”层面，技术深度与原创性明显不足，且存在数据可信度风险。\n\n【逐项问题】\n1. summary_quality（7）：\n   - firecrawl 摘要大量使用“可能包含”“可能提供”等推测性措辞，未基于仓库实际信息（README/文档）核实，属于低置信度填充，应删除或替换为已确认事实。\n   - hermes-agent 摘要中“基于 Hermes 系列模型”“支持工具调用与多轮交互”等表述在给定字段中无依据，需标注来源或删除。\n   - 多条摘要与 description 高度重合（如 dify、langchain），信息增量有限。\n\n2. technical_depth（4）：\n   - 全部条目缺少实现细节：架构组成、关键模块、技术栈选择理由、与同类项目的差异对比均缺失。\n   - 建议每条补充 1-2 个具体技术点，例如 langchain 的 Runnable/LCEL 抽象、dify 的工作流 DSL 与 RAG 管道实现、firecrawl 的抓取管线（渲染、反爬、结构化提取）。\n\n3. relevance（9）：整体与 AI/Agent 主题高度匹配，无明显跑题条目。\n\n4. originality（4）：\n   - key_insight 多为口号式总结（如“持续学习与适应，而非静态功能堆砌”），缺乏从项目事实中提炼的独立判断。\n   - 建议 key_insight 给出可验证的观点，例如“Dify 的差异化在于可视化编排与自托管部署的组合，而非模型能力本身”。\n\n5. formatting（8）：\n   - 字段完整、标签清晰，但 category 分类不一致：hermes-agent、firecrawl、awesome-llm-apps 归为 agent，而后者本质是应用集合/资源库，建议改为 resource 或 collection。\n   - tags 存在同义重复（agent / AI Agents），建议统一词表。\n\n【数据可信度风险（高优先级）】\n   - stars 数值异常：hermes-agent 269475、firecrawl 218498、dify 162715，均远超当前 GitHub 头部项目量级，疑似采集或解析错误，需复核数据源。\n   - collected_at 为 2026-12-09，属未来时间戳，需确认是否为测试数据或时钟错误。\n   - 上述问题若不修正，将直接影响知识库可信度。\n\n【改进建议】\n   - 摘要改为“已确认事实 + 一句技术定位”，禁止无依据推测。\n   - 每条补充一个具体技术细节或对比点。\n   - key_insight 改为可证伪的判断句。\n   - 复核 stars 与时间戳，统一 category 与 tags 词表。",
+  "analyses": [
+    {
+      "source": "github",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": 269475,
+      "language": "Python",
+      "collected_at": "2026-12-09T08:45:52.099589+00:00",
+      "summary": "NousResearch/hermes-agent 是一个可成长型 AI 代理项目，强调随用户需求自适应演进。基于 Hermes 系列模型，支持工具调用与多轮交互，提供可扩展架构，便于集成新能力。项目开源，适合构建个性化助手，但具体实现细节需参考代码。",
+      "tags": [
+        "agent",
+        "llm",
+        "开源",
+        "自适应",
+        "工具调用"
+      ],
+      "relevance_score": 0.8,
+      "category": "agent",
+      "key_insight": "代理的核心在于持续学习与适应，而非静态功能堆砌。"
+    },
+    {
+      "source": "github",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 218498,
+      "language": "TypeScript",
+      "collected_at": "2026-12-09T08:45:52.099610+00:00",
+      "summary": "Firecrawl 是一个为 AI 智能体提供知识基础设施的开源项目，旨在让智能体更智能。它通过连接智能体与网络，以及名为 Alexandria 的综合性知识库，为智能体提供所需的外部知识。该项目可能包含网页抓取、数据提取和知识库集成等功能，帮助智能体获取实时或结构化的信息，从而增强其推理和决策能力。作为 GitHub 上的项目，它可能提供 API 或 SDK 供开发者集成，适用于构建需要外部知识增强的 AI 应用。",
+      "tags": [
+        "web scraping",
+        "knowledge base",
+        "agent",
+        "infrastructure",
+        "LLM"
+      ],
+      "relevance_score": 0.8,
+      "category": "agent",
+      "key_insight": "Firecrawl 通过连接网络和知识库，为智能体提供可扩展的知识基础设施，从而提升其智能水平。"
+    },
+    {
+      "source": "github",
+      "title": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "stars": 162715,
+      "language": "Python",
+      "collected_at": "2026-12-09T08:45:52.099613+00:00",
+      "summary": "Dify 是一个开源的大语言模型应用开发平台，提供可视化工作流编排、RAG 管道和 Agent 构建能力，支持丰富的 AI 模型与工具集成。它允许团队在云、VPC 或自托管环境中部署，实现从原型到生产的一站式协作，无需重建技术栈。",
+      "tags": [
+        "LLM应用开发",
+        "工作流编排",
+        "RAG",
+        "Agent",
+        "开源平台"
+      ],
+      "relevance_score": 0.9,
+      "category": "framework",
+      "key_insight": "Dify 通过可视化工作流和一体化协作环境，降低了 LLM 应用从原型到生产的门槛。"
+    },
+    {
+      "source": "github",
+      "title": "langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "description": "The agent engineering platform.",
+      "stars": 150579,
+      "language": "Python",
+      "collected_at": "2026-12-09T08:45:52.099615+00:00",
+      "summary": "LangChain 是一个用于构建基于大语言模型（LLM）应用的工程平台，专注于代理（agent）系统的开发。它提供模块化组件，支持链式调用、工具集成、记忆管理、检索增强生成（RAG）等功能，简化了复杂 LLM 工作流的编排。该项目拥有活跃的社区和丰富的生态，是当前 LLM 应用开发的主流框架之一。",
+      "tags": [
+        "LLM",
+        "Agent",
+        "框架",
+        "RAG",
+        "工具集成"
+      ],
+      "relevance_score": 0.95,
+      "category": "framework",
+      "key_insight": "LangChain 通过模块化抽象和工具集成，降低了构建 LLM 代理应用的复杂度，成为该领域的核心基础设施。"
+    },
+    {
+      "source": "github",
+      "title": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "stars": 147371,
+      "language": "Python",
+      "collected_at": "2026-12-09T08:45:52.099616+00:00",
+      "summary": "Shubhamsaboo/awesome-llm-apps 是一个开源项目，汇集了超过100个基于大型语言模型（LLM）的AI智能体、智能体技能和RAG（检索增强生成）应用。项目旨在为开发者提供丰富的实践示例和可复用的代码，涵盖多种应用场景，帮助快速构建和部署LLM驱动的应用。所有资源免费开源，适合学习和二次开发。",
+      "tags": [
+        "LLM",
+        "AI Agents",
+        "RAG",
+        "开源项目",
+        "应用示例"
+      ],
+      "relevance_score": 0.9,
+      "category": "agent",
+      "key_insight": "一站式开源LLM应用集合，加速AI智能体与RAG应用的开发与创新。"
+    },
+    {
+      "source": "github",
+      "title": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "stars": 126338,
+      "language": "TypeScript",
+      "collected_at": "2026-12-09T08:45:52.099618+00:00",
+      "summary": "earendil-works/pi 是一个 AI agent 工具包，提供统一的 LLM API 抽象层、可定制的 agent 循环、终端用户界面（TUI）以及编码 agent 命令行工具。该项目旨在简化 AI agent 的开发与部署，让开发者能快速构建和运行基于大语言模型的自动化任务，尤其聚焦于编码辅助场景。",
+      "tags": [
+        "AI agent",
+        "LLM API",
+        "TUI",
+        "CLI",
+        "coding agent"
+      ],
+      "relevance_score": 0.8,
+      "category": "agent",
+      "key_insight": "统一 LLM 接口与 agent 循环，降低 AI 编码助手的开发门槛。"
+    },
+    {
+      "source": "github",
+      "title": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "stars": 125708,
+      "language": "Go",
+      "collected_at": "2026-12-09T08:45:52.099619+00:00",
+      "summary": "Caveman 是一个面向编码智能体的技能与本地代理工具，旨在通过压缩回答和工具输出来减少 token 消耗，同时保证所有原始内容可恢复。它提供技能和本地代理两种形式，让智能体在交互中生成更短的答案和更小的工具输出，从而降低 API 成本并提升效率。项目强调“用更少 token 做更多事”，适用于需要频繁调用 LLM 的编码场景。",
+      "tags": [
+        "token压缩",
+        "编码智能体",
+        "本地代理",
+        "成本优化"
+      ],
+      "relevance_score": 0.8,
+      "category": "tool",
+      "key_insight": "通过可恢复的压缩机制，在编码智能体交互中显著减少 token 消耗而不丢失信息。"
+    },
+    {
+      "source": "github",
+      "title": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+      "stars": 123103,
+      "language": "Python",
+      "collected_at": "2026-12-09T08:45:52.099624+00:00",
+      "summary": "browser-use/browser-use 是一个为 AI 智能体设计的隐蔽浏览器基础设施，专注于绕过反机器人检测。在 Stealth Bench V2 基准测试中，其通过率达到 90.5%，在 7 个参赛项目中排名第一。该项目使 AI 代理能够以更接近真实用户的方式操作浏览器，从而访问受保护的网站，扩展了自动化任务的范围。",
+      "tags": [
+        "AI Agent",
+        "浏览器自动化",
+        "反检测",
+        "Stealth",
+        "基础设施"
+      ],
+      "relevance_score": 0.8,
+      "category": "agent",
+      "key_insight": "高通过率的隐蔽浏览器基础设施显著提升了 AI 代理在真实网络环境中的可用性。"
+    },
+    {
+      "source": "github",
+      "title": "OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "stars": 95194,
+      "language": "TypeScript",
+      "collected_at": "2026-12-09T08:45:52.099626+00:00",
+      "summary": "OpenHands（原OpenDevin）是一个AI驱动的软件开发平台，旨在通过自主AI代理完成编码、调试、测试等开发任务。它提供沙箱环境，集成多种LLM，支持代码生成、执行和迭代，降低开发门槛，提升效率。项目开源，社区活跃，是AI Agent在软件工程领域的重要实践。",
+      "tags": [
+        "AI Agent",
+        "软件开发",
+        "代码生成",
+        "开源",
+        "LLM"
+      ],
+      "relevance_score": 0.9,
+      "category": "agent",
+      "key_insight": "OpenHands通过自主AI代理实现端到端的软件开发自动化，代表了AI与软件工程深度融合的新范式。"
+    },
+    {
+      "source": "github",
+      "title": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "stars": 86294,
+      "language": "Python",
+      "collected_at": "2026-12-09T08:45:52.099627+00:00",
+      "summary": "DeerFlow 是字节跳动开源的长时程 SuperAgent 框架，旨在处理从几分钟到数小时不等的复杂任务。它通过沙箱、记忆、工具、技能、子代理和消息网关等组件，实现研究、编码和创作等能力。该框架支持多层级任务分解与执行，强调长时间自主运行和资源管理，为构建高级 AI 代理提供了模块化基础。",
+      "tags": [
+        "SuperAgent",
+        "长时程任务",
+        "多代理",
+        "沙箱",
+        "开源框架"
+      ],
+      "relevance_score": 0.9,
+      "category": "agent",
+      "key_insight": "通过模块化组件（沙箱、记忆、子代理等）支持长时程自主任务，是构建复杂 AI 代理的通用底座。"
+    }
+  ]
+}
