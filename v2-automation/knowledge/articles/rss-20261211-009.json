@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261211-009",
+  "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.13924",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T00:56:25.046073+00:00",
+  "collected_at": "2026-12-11T00:56:25.046073+00:00",
+  "summary": "该论文提出PatchlessBench，用于评估编码智能体在无补丁窗口（即漏洞已披露但官方补丁尚未发布）内识别高严重性修复的能力。其核心价值在于揭示现有编码智能体在真实安全场景下的检测短板，为提升智能体的安全推理与代码修复能力提供基准。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "security",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T00:57:08.829075+00:00"
+}

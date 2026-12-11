@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261211-003",
+  "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.13797",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T00:56:25.046011+00:00",
+  "collected_at": "2026-12-11T00:56:25.046011+00:00",
+  "summary": "该论文对 NeuralSound 和 Moises 两种工具在双轨音乐源分离任务上进行了受控基准测试，通过统一实验设置比较了它们的分离性能。研究提供了客观的评估结果，有助于理解不同方法在实际音乐分离场景中的优劣，为音频处理领域的研究者和开发者提供了参考依据。",
+  "score": 7,
+  "tags": [
+    "audio",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T00:57:08.829059+00:00"
+}

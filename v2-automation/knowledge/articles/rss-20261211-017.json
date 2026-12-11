@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261211-017",
+  "title": "Creation Method of Komorebi Design Using Deep Learning and Evolutionary Algorithm",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.14083",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T00:56:25.046100+00:00",
+  "collected_at": "2026-12-11T00:56:25.046100+00:00",
+  "summary": "该论文提出了一种结合深度学习与进化算法的方法，用于自动生成具有光影斑驳效果的Komorebi设计图案。其核心价值在于将生成式AI与进化优化相结合，为艺术设计领域提供了一种新颖的自动化创作工具，并展示了跨学科方法在创意任务中的潜力。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T00:57:08.829095+00:00"
+}

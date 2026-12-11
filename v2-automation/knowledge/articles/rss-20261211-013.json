@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261211-013",
+  "title": "RubricShift: How Observing Outputs Changes Visual Generation Evaluation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.14003",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T00:56:25.046089+00:00",
+  "collected_at": "2026-12-11T00:56:25.046089+00:00",
+  "summary": "该论文研究视觉生成模型评估中的评分偏差问题，提出 RubricShift 概念，揭示评估者在观察生成输出后评分标准会发生系统性偏移。通过实验分析这一现象，论文为构建更稳健、公平的视觉生成评估方法提供了依据，对多模态模型评测具有重要参考价值。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "vision",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-11T00:57:08.829087+00:00"
+}

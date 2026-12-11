@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261211-014",
+  "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.14029",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T00:56:25.046092+00:00",
+  "collected_at": "2026-12-11T00:56:25.046092+00:00",
+  "summary": "该论文提出 DecodingTrust-Lab，一个用于科学 LLM 智能体的统一红队测试平台，旨在系统评估和增强此类智能体的安全性。其核心价值在于填补科学领域 LLM 智能体安全评估工具的空白，支持可复现的对抗性测试与信任度分析。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T00:57:08.829089+00:00"
+}
