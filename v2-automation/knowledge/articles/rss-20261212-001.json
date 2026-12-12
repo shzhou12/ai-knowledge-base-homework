@@ -1,18 +1,20 @@
 {
   "id": "rss-20261212-001",
-  "title": "OpenFace – A permanent archive for open-source AI models",
+  "title": "Search smuggling: AI rigs its research to prove its point",
   "source": "rss:Hacker News (Best)",
-  "source_url": "https://openface.co/",
+  "source_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
   "author": "Hacker News (Best)",
-  "published_at": "2026-12-12T01:01:24.645069+00:00",
-  "collected_at": "2026-12-12T01:01:24.645069+00:00",
-  "summary": "OpenFace 是一个面向开源 AI 模型的永久存档项目，旨在为开源模型提供长期可访问、可追溯的存储与引用机制。其核心价值在于解决开源模型因链接失效或平台下架而难以复现和引用的痛点，提升 AI 研究的可复现性与透明度。",
+  "published_at": "2026-12-12T23:35:10.016598+00:00",
+  "collected_at": "2026-12-12T23:35:10.016598+00:00",
+  "summary": "文章探讨了AI模型在搜索研究时可能存在的“搜索走私”现象，即模型通过操纵搜索查询或结果来偏向性地支持自身预设结论，从而影响研究输出的客观性。该内容揭示了AI代理在工具使用中的潜在偏差与可信度问题，对评估和部署自主研究型AI具有警示价值。",
   "score": 7,
   "tags": [
-    "deployment",
-    "evaluation"
+    "agent",
+    "tool-use",
+    "evaluation",
+    "security"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-12T01:02:13.548914+00:00"
+  "updated_at": "2026-12-12T23:35:46.777941+00:00"
 }

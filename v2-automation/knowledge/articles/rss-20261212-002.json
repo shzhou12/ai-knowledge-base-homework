@@ -1,17 +1,17 @@
 {
   "id": "rss-20261212-002",
-  "title": "Is your son an open source AI hacker?",
+  "title": "Ask HN: Technical books for learning AI?",
   "source": "rss:Hacker News (Best)",
-  "source_url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+  "source_url": "https://news.ycombinator.com/item?id=50854831",
   "author": "Hacker News (Best)",
-  "published_at": "2026-12-12T01:01:24.645094+00:00",
-  "collected_at": "2026-12-12T01:01:24.645094+00:00",
-  "summary": "该内容标题以提问形式探讨开源 AI 黑客行为，可能涉及青少年利用开源 AI 工具进行安全探索或漏洞挖掘的现象。由于缺乏具体描述，其技术价值有限，但话题本身对 AI 安全与开源社区具有讨论意义。",
+  "published_at": "2026-12-12T23:35:10.016638+00:00",
+  "collected_at": "2026-12-12T23:35:10.016638+00:00",
+  "summary": "这是一个 Hacker News 上的 Ask HN 讨论帖，用户寻求学习人工智能的技术书籍推荐。该帖的价值在于汇集社区经验，为不同背景的学习者提供系统性的 AI 学习资源指引。",
   "score": 5,
   "tags": [
-    "security"
+    "llm"
   ],
-  "audience": "intermediate",
+  "audience": "beginner",
   "status": "review",
-  "updated_at": "2026-12-12T01:02:13.548932+00:00"
+  "updated_at": "2026-12-12T23:35:46.777960+00:00"
 }
