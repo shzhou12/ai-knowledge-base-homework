@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261212-019",
+  "title": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15994",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-12T01:01:24.996708+00:00",
+  "collected_at": "2026-12-12T01:01:24.996708+00:00",
+  "summary": "该论文提出利用先修关系图来优化生成课程本体上的冷启动学习路径规划，通过构建课程概念间的依赖图，帮助学习者快速找到适合的起点，从而缩短初始适应阶段。其价值在于将图结构方法应用于个性化学习路径推荐，提升了冷启动场景下的学习效率。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-12T01:02:13.548982+00:00"
+}

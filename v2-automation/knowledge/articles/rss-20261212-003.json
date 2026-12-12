@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261212-003",
+  "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-12T01:01:24.645100+00:00",
+  "collected_at": "2026-12-12T01:01:24.645100+00:00",
+  "summary": "该内容讨论了美国政府与前沿AI实验室可能正在谋划限制或扼杀开放权重AI模型的传闻与政策动向。核心价值在于揭示开放权重AI模型面临的监管风险，以及这对AI开源生态和技术创新的潜在影响。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "security",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-12T01:02:13.548936+00:00"
+}

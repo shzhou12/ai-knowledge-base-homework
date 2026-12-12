@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261212-016",
+  "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15929",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-12T01:01:24.996697+00:00",
+  "collected_at": "2026-12-12T01:01:24.996697+00:00",
+  "summary": "该论文提出分层语义残差学习框架，将推荐系统中的稳定语义表示与细粒度信号分离建模，以提升大规模推荐的可扩展性、鲁棒性和可预测性。核心价值在于通过残差学习兼顾语义稳定性与个性化细节，为工业级推荐系统提供更可靠的建模范式。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-12T01:02:13.548974+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261212-006",
+  "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15625",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-12T01:01:24.996650+00:00",
+  "collected_at": "2026-12-12T01:01:24.996650+00:00",
+  "summary": "该论文提出 ChEBI2Logic，将化学分类本体 ChEBI 中的自然语言定义自动翻译为逻辑规则，以支持可解释的化学分类推理。其核心价值在于打通自然语言与形式逻辑之间的鸿沟，提升化学知识库的自动化推理与验证能力。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-12T01:02:13.548942+00:00"
+}
