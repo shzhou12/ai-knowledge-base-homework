@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-012",
+  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T23:22:59.663268+00:00",
+  "collected_at": "2026-12-13T23:22:59.663268+00:00",
+  "summary": "该博客展示了在 Lenovo ThinkStation PGX（搭载 NVIDIA GB10）上，利用小型语言模型在 24 小时内构建实用 AI 应用的可能性。内容涵盖硬件配置、模型选择与快速原型开发流程，为开发者提供了在有限时间内实现端侧 AI 项目的实践参考。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T23:23:32.609597+00:00"
+}

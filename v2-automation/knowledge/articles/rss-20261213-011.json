@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-011",
+  "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T23:22:59.663266+00:00",
+  "collected_at": "2026-12-13T23:22:59.663266+00:00",
+  "summary": "该博客介绍了为欧盟人工智能办公室的有害操纵评估提出的开放、标准化报告框架，旨在统一评估流程和结果呈现，提升AI系统操纵性风险评估的透明度和可比性。其价值在于为监管机构、开发者和研究者提供可复用的评估规范，促进AI安全治理的协作与合规。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T23:23:32.609591+00:00"
+}

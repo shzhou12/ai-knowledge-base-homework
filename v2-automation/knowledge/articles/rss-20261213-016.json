@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-016",
+  "title": "Harness Adapters for All, Now!",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T23:22:59.663280+00:00",
+  "collected_at": "2026-12-13T23:22:59.663280+00:00",
+  "summary": "Hugging Face 博客介绍了 Harness Adapters 的发布，这是一种用于将 AI 智能体框架（如 Harness）与不同模型和工具集成的适配器方案，旨在简化智能体系统的部署与扩展。该内容提供了实用的集成模式，降低了构建多工具智能体应用的门槛。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T23:23:32.609605+00:00"
+}

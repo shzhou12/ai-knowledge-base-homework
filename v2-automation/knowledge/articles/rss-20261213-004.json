@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-004",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/training-swarms-part-2",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T23:22:59.663214+00:00",
+  "collected_at": "2026-12-13T23:22:59.663214+00:00",
+  "summary": "该文章探讨了在多智能体系统中，让智能体群体进行通信（swarm talk）何时能带来收益，并对比了群体、个体、留言板和工件库等不同协作模式。核心价值在于为多智能体系统的通信机制设计提供实践指导，帮助开发者判断何时引入群体通信能提升效果。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "agent",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T23:23:32.609574+00:00"
+}
