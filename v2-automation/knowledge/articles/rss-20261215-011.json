@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261215-011",
+  "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17452",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:18:52.998236+00:00",
+  "collected_at": "2026-12-15T04:18:52.998236+00:00",
+  "summary": "该论文研究多模态思维链（Multimodal Chain of Thought）中不同模态信息的贡献分解问题，提出方法识别推理过程中文本与视觉等模态各自的作用。其价值在于提升多模态推理的可解释性与诊断能力，为改进多模态 CoT 提示与模型设计提供依据。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "vision",
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T04:19:28.856451+00:00"
+}

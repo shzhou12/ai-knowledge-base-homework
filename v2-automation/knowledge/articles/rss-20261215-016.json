@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261215-016",
+  "title": "The Agreement Trap in Human-AI Decision-Making",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17588",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:18:52.998262+00:00",
+  "collected_at": "2026-12-15T04:18:52.998262+00:00",
+  "summary": "该论文探讨人机协作决策中的“一致性陷阱”，即人类倾向于过度认同AI建议，导致集体判断偏差或错误放大。文章分析了这种认知偏差的成因与影响，并提出了缓解策略，对设计更可靠的人机协同决策系统具有参考价值。",
+  "score": 6,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T04:19:28.856466+00:00"
+}

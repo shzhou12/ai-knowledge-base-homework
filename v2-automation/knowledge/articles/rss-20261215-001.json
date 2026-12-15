@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-001",
+  "title": "Gemini Agent",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://gemini.google/overview/agent/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-15T04:18:52.596625+00:00",
+  "collected_at": "2026-12-15T04:18:52.596625+00:00",
+  "summary": "该内容来自 Hacker News 最佳榜单，标题为 Gemini Agent，但未提供具体描述。从标题推断，可能涉及基于 Gemini 模型的智能体（Agent）技术，涵盖工具调用、多智能体协作或任务规划等方向，对关注 LLM 智能体应用的开发者具有参考价值。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T04:19:28.856403+00:00"
+}

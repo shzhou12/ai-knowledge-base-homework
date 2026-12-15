@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261215-007",
+  "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17422",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-15T04:18:52.998217+00:00",
+  "collected_at": "2026-12-15T04:18:52.998217+00:00",
+  "summary": "该论文针对工程标准领域的检索增强生成（RAG）系统，提出将答案正确性与证据来源（provenance）解耦评估的方法，避免仅凭最终答案正确而掩盖引用证据不可靠的问题。其价值在于为高可靠性要求的工程标准问答场景提供了更细粒度的评测框架，有助于提升 RAG 系统的可信度与可审计性。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-15T04:19:28.856435+00:00"
+}
