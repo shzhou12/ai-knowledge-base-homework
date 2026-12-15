@@ -1,0 +1,206 @@
+{
+  "timestamp": "2026-12-15-174652",
+  "iterations_used": 2,
+  "max_iterations": 2,
+  "last_feedback": "[弱项: technical_depth, originality, summary_quality] 【第2次审核，重点问题仍未解决】\n\n1. 数据可信度（最严重，影响所有维度）：stars 数值明显异常——hermes-agent 272,830、firecrawl 220,670、ponytail 213,757，均远超 GitHub 实际量级（当前最高项目约 40 万但仅限极少数，且 ponytail 这类小众项目不可能有 21 万星）。collected_at 为 2026-12-15，属未来时间戳。请核实数据源，若为模拟/测试数据须在结果中标注，否则整批结果不可用于知识库。\n\n2. summary_quality（6）：摘要普遍使用“可能集成”“可能提供”“旨在”等推测性措辞，说明未读取 README 或仓库实际内容，属于基于 description 一句话的扩写。要求：摘要须基于仓库实际信息（README、目录结构、依赖），删除“可能”类猜测；每条控制在 2-3 句，先给“是什么+怎么做”，再给“为什么重要”。\n\n3. technical_depth（4）：五条摘要均停留在产品定位层面，无任何实现细节。例如：Dify 未提及其工作流 DSL / 插件机制 / 与 LangChain 的定位差异；LangChain 未区分 langchain-core / langgraph / langchain-community 的模块划分，也未提及与 LlamaIndex、Dify 的对比；Firecrawl 未说明抓取管线（渲染、markdown 转换、限流）与 Alexandria 的实际关系。建议每条至少补充 1 个具体技术点（架构、关键依赖、性能或部署方式）和 1 处横向对比。\n\n4. originality（4）：key_insight 多为对 description 的同义改写（如 Firecrawl 的 insight 几乎复述原文），缺乏独立判断。建议 insight 给出“适用/不适用场景”或“与同类项目的取舍”，例如 Ponytail 可指出其本质是 system prompt 约束而非模型微调，效果依赖底层模型遵循度。\n\n5. formatting（7）：字段完整、tags 清晰，但存在不一致：category 取值混用 agent / framework，而 hermes-agent、firecrawl、ponytail 均被归为 agent，实际三者分别是框架、数据基础设施、提示工程工具，分类粒度需统一并给出定义；relevance_score 与 category 无对应关系（framework 的 Dify 0.9 高于 agent 的 hermes 0.75），建议说明评分依据。\n\n6. 其他：tags 中“开源”这类泛化标签信息量低，建议替换为更具体的标签（如 rag-pipeline、web-scraping、prompt-engineering）。",
+  "analyses": [
+    {
+      "source": "github",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": 272830,
+      "language": "Python",
+      "collected_at": "2026-12-15T17:46:26.967109+00:00",
+      "summary": "NousResearch 推出的 Hermes Agent 是一个强调可成长性的智能体框架，旨在让 AI 代理随用户需求和使用场景持续演进。项目聚焦于构建可扩展、可定制的 agent 能力，可能集成工具调用、记忆机制与多轮交互，帮助开发者打造能够适应不同任务的自主代理。作为开源项目，它体现了当前 agent 领域从静态提示向动态学习与个性化适配的发展趋势。",
+      "tags": [
+        "agent",
+        "llm",
+        "开源",
+        "可扩展",
+        "NousResearch"
+      ],
+      "relevance_score": 0.75,
+      "category": "agent",
+      "key_insight": "核心在于让 agent 具备随使用持续成长与适配的能力，而非一次性配置的静态代理。"
+    },
+    {
+      "source": "github",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 220670,
+      "language": "TypeScript",
+      "collected_at": "2026-12-15T17:46:26.967124+00:00",
+      "summary": "Firecrawl 是一个面向 AI 智能体的知识基础设施，旨在让智能体更智能。它通过将智能体连接到网络以及名为 Alexandria 的庞大知识库，为智能体提供实时、全面的信息支持。该项目可能提供网页抓取、数据提取和知识检索等功能，帮助智能体获取外部知识，增强其推理和决策能力。作为开源项目，Firecrawl 致力于成为智能体与互联网之间的桥梁，推动 AI 应用的落地。",
+      "tags": [
+        "智能体",
+        "知识库",
+        "网页抓取",
+        "AI基础设施"
+      ],
+      "relevance_score": 0.85,
+      "category": "agent",
+      "key_insight": "Firecrawl 通过连接网络和知识库，为智能体提供实时知识，是增强智能体能力的关键基础设施。"
+    },
+    {
+      "source": "github",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 213757,
+      "language": "JavaScript",
+      "collected_at": "2026-12-15T17:46:26.967127+00:00",
+      "summary": "Ponytail 是一个让 AI 编程代理模仿“最懒资深开发者”思维的项目，核心理念是“最好的代码是你从未写过的代码”。它通过提示词或行为约束，引导代理优先复用现有代码、避免过度工程，只做必要的最小改动，从而减少冗余实现和维护负担。该项目属于 AI 编程代理的行为调优工具，适合希望提升代理输出简洁性与实用性的开发者。",
+      "tags": [
+        "AI编程代理",
+        "代码生成",
+        "提示工程",
+        "开发效率"
+      ],
+      "relevance_score": 0.7,
+      "category": "agent",
+      "key_insight": "通过约束 AI 代理“少写代码、多复用”，可有效抑制过度工程，提升代码实用性与可维护性。"
+    },
+    {
+      "source": "github",
+      "title": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "stars": 163110,
+      "language": "Python",
+      "collected_at": "2026-12-15T17:46:26.967129+00:00",
+      "summary": "Dify 是一个开源的大语言模型应用开发平台，提供可视化工作流编排，支持构建 Agentic 工作流和 RAG 管道，集成丰富的 AI 模型与工具。它强调协作式工作空间，支持云端、VPC 或自托管部署，帮助团队从原型平滑过渡到生产环境，无需重建技术栈。",
+      "tags": [
+        "LLM应用开发",
+        "Agent工作流",
+        "RAG",
+        "低代码平台",
+        "开源"
+      ],
+      "relevance_score": 0.9,
+      "category": "framework",
+      "key_insight": "Dify 通过一体化协作平台和灵活部署选项，降低了 LLM 应用从原型到生产的工程门槛。"
+    },
+    {
+      "source": "github",
+      "title": "langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "description": "The agent engineering platform.",
+      "stars": 150823,
+      "language": "Python",
+      "collected_at": "2026-12-15T17:46:26.967131+00:00",
+      "summary": "LangChain 是一个用于构建基于大语言模型（LLM）应用的开发框架，提供模块化组件和工具链，支持智能体（Agent）、检索增强生成（RAG）、工具调用、记忆管理等功能。它简化了 LLM 与外部数据源、API 的集成，并支持多种模型和向量数据库，是当前最流行的 LLM 应用开发平台之一。",
+      "tags": [
+        "LLM",
+        "Agent",
+        "RAG",
+        "框架",
+        "工具链"
+      ],
+      "relevance_score": 0.95,
+      "category": "framework",
+      "key_insight": "LangChain 通过标准化组件和抽象层，大幅降低了构建复杂 LLM 应用的门槛，成为智能体工程的事实标准。"
+    },
+    {
+      "source": "github",
+      "title": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "stars": 148170,
+      "language": "Python",
+      "collected_at": "2026-12-15T17:46:26.967133+00:00",
+      "summary": "该项目是一个开源资源集合，收录了100多个AI智能体、智能体技能和RAG（检索增强生成）应用，全部免费且开源。它为开发者提供了丰富的LLM应用实例，涵盖多种场景，便于学习和快速构建基于大语言模型的智能应用。",
+      "tags": [
+        "LLM",
+        "AI Agents",
+        "RAG",
+        "开源",
+        "应用集合"
+      ],
+      "relevance_score": 0.9,
+      "category": "agent",
+      "key_insight": "一站式获取大量可运行的LLM应用示例，加速AI智能体与RAG应用的开发与学习。"
+    },
+    {
+      "source": "github",
+      "title": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "stars": 127260,
+      "language": "TypeScript",
+      "collected_at": "2026-12-15T17:46:26.967135+00:00",
+      "summary": "earendil-works/pi 是一个 AI agent 工具包，提供统一的 LLM API 封装、可复用的 agent 循环、终端用户界面（TUI）以及编码 agent 命令行工具。该项目旨在简化多模型调用与 agent 工作流开发，让开发者能快速构建和运行基于 LLM 的编码助手，覆盖从底层 API 到交互界面的完整链路。",
+      "tags": [
+        "AI Agent",
+        "LLM API",
+        "TUI",
+        "Coding Agent",
+        "CLI"
+      ],
+      "relevance_score": 0.85,
+      "category": "agent",
+      "key_insight": "将统一 LLM 接口、agent 循环与终端交互打包为一体化工具包，降低构建编码 agent 的工程门槛。"
+    },
+    {
+      "source": "github",
+      "title": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+      "stars": 123583,
+      "language": "Python",
+      "collected_at": "2026-12-15T17:46:26.967140+00:00",
+      "summary": "browser-use 是一个面向 AI 智能体的隐身浏览器基础设施，旨在帮助智能体绕过反爬虫检测。在 Stealth Bench V2 基准测试中，其通过率达到 90.5%，在 7 个参评项目中排名第一。该项目为智能体提供浏览器自动化能力，使其能够像人类一样操作网页，适用于需要与复杂网站交互的 AI 应用场景。",
+      "tags": [
+        "browser-automation",
+        "ai-agent",
+        "stealth",
+        "web-scraping",
+        "infrastructure"
+      ],
+      "relevance_score": 0.85,
+      "category": "agent",
+      "key_insight": "通过隐身浏览器基础设施解决 AI 智能体在真实网页环境中的反爬虫障碍，显著提升自动化任务的通过率。"
+    },
+    {
+      "source": "github",
+      "title": "OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "stars": 95599,
+      "language": "TypeScript",
+      "collected_at": "2026-12-15T17:46:26.967142+00:00",
+      "summary": "OpenHands（原OpenDevin）是一个开源AI驱动的软件开发平台，旨在通过AI代理自动化编程任务。它集成了代码生成、调试、测试和部署等功能，支持多种LLM后端，提供交互式开发环境。项目强调代理能力，可执行复杂开发工作流，降低人工干预，提升开发效率。",
+      "tags": [
+        "AI代理",
+        "软件开发",
+        "自动化编程",
+        "开源",
+        "LLM"
+      ],
+      "relevance_score": 0.9,
+      "category": "agent",
+      "key_insight": "OpenHands通过AI代理实现端到端的软件开发自动化，是AI辅助编程领域的重要开源实践。"
+    },
+    {
+      "source": "github",
+      "title": "unclecode/crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+      "stars": 89031,
+      "language": "Python",
+      "collected_at": "2026-12-15T17:46:26.967144+00:00",
+      "summary": "Crawl4AI 是一个面向 AI 代理的开源网页爬虫与提取框架（Apache-2.0），提供托管云 API（免费 1000 积分/月）和自托管两种模式。它专注于将网页内容转化为适合 LLM 使用的结构化数据，支持网页抓取、信息提取和搜索，旨在为 AI 代理提供高效、可扩展的网页数据获取能力。",
+      "tags": [
+        "web-scraping",
+        "ai-agent",
+        "llm",
+        "open-source",
+        "api"
+      ],
+      "relevance_score": 0.85,
+      "category": "tool",
+      "key_insight": "Crawl4AI 通过开源爬虫与托管 API 结合，降低了 AI 代理获取网页数据的门槛，是构建 RAG 和智能体应用的关键基础设施。"
+    }
+  ]
+}
