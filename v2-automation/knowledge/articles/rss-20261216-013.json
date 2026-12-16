@@ -1,18 +1,20 @@
 {
   "id": "rss-20261216-013",
-  "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+  "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19275",
+  "source_url": "https://arxiv.org/abs/2612.23020",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:22:47.341411+00:00",
-  "collected_at": "2026-12-16T03:22:47.341411+00:00",
-  "summary": "该论文探讨使用 LLM 作为评判者（LLM Judges）来测量罕见事件时面临的挑战，例如样本稀缺、评判偏差和统计功效不足，并提出若干实用的缓解策略。其价值在于为依赖 LLM 自动评估的团队提供可操作的可靠性改进方法。",
-  "score": 7,
+  "published_at": "2026-12-16T18:35:03.545858+00:00",
+  "collected_at": "2026-12-16T18:35:03.545858+00:00",
+  "summary": "该论文提出 OPTAgent 框架，旨在将孤立的求解器（standalone solvers）整合为具备部署感知能力的求解器生态系统，强调求解器之间的协同与部署环境适配。其核心价值在于从单点求解能力转向面向实际部署的多求解器编排与生态化协作，为 agent 系统的工程化落地提供参考。",
+  "score": 6,
   "tags": [
-    "llm",
-    "evaluation"
+    "agent",
+    "multi-agent",
+    "deployment",
+    "tool-use"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T03:23:25.220255+00:00"
+  "updated_at": "2026-12-16T18:35:39.973070+00:00"
 }

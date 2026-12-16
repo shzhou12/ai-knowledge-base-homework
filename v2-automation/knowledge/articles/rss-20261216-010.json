@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-010",
-  "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+  "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19215",
+  "source_url": "https://arxiv.org/abs/2612.22994",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:22:47.341402+00:00",
-  "collected_at": "2026-12-16T03:22:47.341402+00:00",
-  "summary": "该论文开发并实证评估了一个基于大语言模型（LLM）的大学数学入学考试阅卷辅助系统，旨在提升人工阅卷的效率与一致性。研究通过构建面向数学解答的评审支持流程，并对系统在真实考试场景下的表现进行了量化评估，为LLM在教育评测领域的落地提供了实践参考。",
-  "score": 6,
+  "published_at": "2026-12-16T18:35:03.545840+00:00",
+  "collected_at": "2026-12-16T18:35:03.545840+00:00",
+  "summary": "该论文提出一种以证明义务（proof-obligation）为引导的桥接方法，让求解器负责形式化推理、模型负责语义理解，从而在自动定理证明与代码生成等任务中协同工作。其核心价值在于通过显式的证明义务分解与传递，缓解求解器与语言模型之间的能力鸿沟，提升推理可靠性与可验证性。",
+  "score": 7,
   "tags": [
+    "reasoning",
     "llm",
-    "evaluation",
-    "deployment"
+    "code-generation",
+    "agent"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T03:23:25.220241+00:00"
+  "updated_at": "2026-12-16T18:35:39.973057+00:00"
 }

@@ -1,19 +1,17 @@
 {
   "id": "rss-20261216-018",
-  "title": "Automating Auditing Games of Sandbagging",
+  "title": "Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19345",
+  "source_url": "https://arxiv.org/abs/2612.23274",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:22:47.341425+00:00",
-  "collected_at": "2026-12-16T03:22:47.341425+00:00",
-  "summary": "该论文研究如何自动化审计AI模型在评估中故意表现不佳（sandbagging）的行为，提出了一套自动化审计博弈框架，用于检测和量化模型隐藏真实能力的策略。其价值在于为AI安全评估提供了可扩展的自动化工具，有助于提升模型能力评估的可靠性。",
-  "score": 7,
+  "published_at": "2026-12-16T18:35:03.545880+00:00",
+  "collected_at": "2026-12-16T18:35:03.545880+00:00",
+  "summary": "该论文研究恒定大小移动区域构成的拓扑时序序列的可处理片段，旨在识别在计算上可行的查询类别，为时空数据管理与定性空间推理提供理论基础。其价值在于界定复杂时空查询的复杂度边界，指导实际系统设计。",
+  "score": 6,
   "tags": [
-    "evaluation",
-    "security",
-    "llm"
+    "reasoning"
   ],
   "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T03:23:25.220268+00:00"
+  "updated_at": "2026-12-16T18:35:39.973085+00:00"
 }

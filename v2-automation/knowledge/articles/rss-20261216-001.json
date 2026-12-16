@@ -1,18 +1,18 @@
 {
   "id": "rss-20261216-001",
-  "title": "Go Contributions in the LLM Era",
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
   "source": "rss:Hacker News (Best)",
-  "source_url": "https://go.dev/blog/llm-era",
+  "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
   "author": "Hacker News (Best)",
-  "published_at": "2026-12-16T03:22:47.241965+00:00",
-  "collected_at": "2026-12-16T03:22:47.241965+00:00",
-  "summary": "该文章探讨了在大型语言模型（LLM）时代，Go 语言社区贡献的现状与变化，可能涉及 LLM 辅助代码生成对 Go 项目贡献模式的影响。内容为技术社区的经验分享，对关注开源协作与 AI 工具结合的开发者有参考价值。",
+  "published_at": "2026-12-16T18:35:02.881935+00:00",
+  "collected_at": "2026-12-16T18:35:02.881935+00:00",
+  "summary": "Google 与美国联邦贸易委员会（FTC）达成和解，将支付 10 亿美元并允许学校选择退出其 AI 模式。该事件凸显了 AI 产品在教育和公共部门部署中的合规与用户选择权问题，对 AI 治理和隐私保护具有参考价值。",
   "score": 6,
   "tags": [
-    "llm",
-    "code-generation"
+    "deployment",
+    "security"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T03:23:25.220203+00:00"
+  "updated_at": "2026-12-16T18:35:39.973024+00:00"
 }

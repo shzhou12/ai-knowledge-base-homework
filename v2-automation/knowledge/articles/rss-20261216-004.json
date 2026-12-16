@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-004",
+  "title": "AI was cheap until we couldn't work without it",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-16T18:35:02.881974+00:00",
+  "collected_at": "2026-12-16T18:35:02.881974+00:00",
+  "summary": "文章讨论了 AI 工具（尤其是 LLM）从早期低成本实验到成为工作流程中不可或缺的依赖后，成本结构发生的变化。核心观点是，当团队深度依赖 AI 后，推理成本、维护开销和供应商锁定等问题会显著上升，提醒开发者关注 AI 集成的长期经济性和可持续性。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T18:35:39.973045+00:00"
+}

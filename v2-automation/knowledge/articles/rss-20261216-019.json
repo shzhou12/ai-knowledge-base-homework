@@ -1,18 +1,17 @@
 {
   "id": "rss-20261216-019",
-  "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+  "title": "Tractability of Multi-Scale Mereological Relations",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19368",
+  "source_url": "https://arxiv.org/abs/2612.23278",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:22:47.341428+00:00",
-  "collected_at": "2026-12-16T03:22:47.341428+00:00",
-  "summary": "ReCast 提出了一种误差补偿权重整形方法，用于超低位量化（如 2-bit 及以下）的神经网络压缩，通过动态调整权重以补偿量化误差，从而在极低比特下保持模型精度。该技术为边缘部署和大模型压缩提供了新的高效方案，具有较高的实用价值。",
-  "score": 7,
+  "published_at": "2026-12-16T18:35:03.545884+00:00",
+  "collected_at": "2026-12-16T18:35:03.545884+00:00",
+  "summary": "该论文探讨了多尺度部分整体关系（mereological relations）的可处理性，分析了在不同尺度下部分-整体推理的计算复杂度。其价值在于为知识表示和空间推理中的多尺度建模提供了理论边界，有助于设计高效算法。",
+  "score": 6,
   "tags": [
-    "deployment",
-    "llm"
+    "reasoning"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T03:23:25.220271+00:00"
+  "updated_at": "2026-12-16T18:35:39.973088+00:00"
 }

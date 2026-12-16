@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-014",
-  "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+  "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19276",
+  "source_url": "https://arxiv.org/abs/2612.23041",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:22:47.341414+00:00",
-  "collected_at": "2026-12-16T03:22:47.341414+00:00",
-  "summary": "该论文提出一种基于多智能体（multi-agent）的虚拟干湿闭环框架，用于持续迭代优化TCR-pMHC结合预测模型，将计算预测与实验验证形成自动化反馈循环。其核心价值在于利用多智能体协作实现预测模型的持续进化，为免疫治疗与抗原特异性研究提供可迭代的AI驱动方案。",
-  "score": 7,
+  "published_at": "2026-12-16T18:35:03.545862+00:00",
+  "collected_at": "2026-12-16T18:35:03.545862+00:00",
+  "summary": "该论文探讨了在多模态医学推理中应用系统1（快速、直觉式）建模的可行性，通过借鉴Jevons的决策理论，分析如何实现高效、低延迟的医疗决策。研究价值在于为资源受限的临床场景提供了一种平衡推理速度与准确性的新思路，并可能推动多模态医疗AI的实用化部署。",
+  "score": 6,
   "tags": [
-    "multi-agent",
-    "agent",
+    "reasoning",
+    "vision",
+    "llm",
     "evaluation"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T03:23:25.220258+00:00"
+  "updated_at": "2026-12-16T18:35:39.973073+00:00"
 }

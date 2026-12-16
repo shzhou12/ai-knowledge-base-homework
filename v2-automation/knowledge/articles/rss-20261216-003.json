@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-003",
+  "title": "AI attack tools are making margin calls on tech debt",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-16T18:35:02.881969+00:00",
+  "collected_at": "2026-12-16T18:35:02.881969+00:00",
+  "summary": "文章探讨了AI攻击工具如何迫使企业偿还技术债务，强调自动化攻击工具降低了攻击门槛，使未修补的系统漏洞和过时架构面临更大风险。核心价值在于提醒技术团队将安全债视为必须优先处理的财务性风险，而非可无限期推迟的工程问题。",
+  "score": 7,
+  "tags": [
+    "security",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T18:35:39.973042+00:00"
+}

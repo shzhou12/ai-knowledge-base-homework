@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-016",
-  "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+  "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19294",
+  "source_url": "https://arxiv.org/abs/2612.23123",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T03:22:47.341419+00:00",
-  "collected_at": "2026-12-16T03:22:47.341419+00:00",
-  "summary": "该案例研究揭示了基于LLM的编译器优化中存在的静默错误编译和提示注入风险，展示了攻击者如何通过操纵提示导致编译器生成错误但难以察觉的优化代码。这项工作强调了在将LLM集成到编译器优化流程时，必须考虑安全性和正确性验证，对LLM在代码生成与优化领域的安全部署具有警示价值。",
+  "published_at": "2026-12-16T18:35:03.545871+00:00",
+  "collected_at": "2026-12-16T18:35:03.545871+00:00",
+  "summary": "该论文研究了在混合偏好数据上训练的模型对潜意识启动（subliminal priming）的易感性，发现这类模型更容易受到潜意识迁移的影响，即微妙的提示可以改变模型行为。这项工作揭示了偏好训练数据可能引入的安全隐患，对模型对齐和鲁棒性评估具有重要价值。",
   "score": 7,
   "tags": [
     "llm",
     "security",
-    "code-generation",
-    "prompt-engineering"
+    "evaluation"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T03:23:25.220263+00:00"
+  "updated_at": "2026-12-16T18:35:39.973079+00:00"
 }
