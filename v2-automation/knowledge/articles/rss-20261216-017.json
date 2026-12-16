@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-017",
+  "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19310",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:22:47.341422+00:00",
+  "collected_at": "2026-12-16T03:22:47.341422+00:00",
+  "summary": "该论文针对分析型智能体的可靠性问题，提出了一种结合单跳检索、确定性计算和单一事实源维护的方法。其核心价值在于通过减少检索复杂性和确保计算确定性，提升智能体在数据分析任务中的准确性与可维护性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T03:23:25.220266+00:00"
+}

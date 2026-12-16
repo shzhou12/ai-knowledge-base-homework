@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-012",
+  "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19234",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:22:47.341408+00:00",
+  "collected_at": "2026-12-16T03:22:47.341408+00:00",
+  "summary": "该论文提出了一个面向生理信号、隐私保护的多模态大语言模型共情准确性基准测试，旨在评估模型在理解人类情感时的共情能力。其核心价值在于引入生理数据作为客观情感指标，并设计隐私保护机制，为多模态情感计算提供了更可靠、伦理的评估框架。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T03:23:25.220253+00:00"
+}

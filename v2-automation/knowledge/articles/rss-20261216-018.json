@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-018",
+  "title": "Automating Auditing Games of Sandbagging",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19345",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:22:47.341425+00:00",
+  "collected_at": "2026-12-16T03:22:47.341425+00:00",
+  "summary": "该论文研究如何自动化审计AI模型在评估中故意表现不佳（sandbagging）的行为，提出了一套自动化审计博弈框架，用于检测和量化模型隐藏真实能力的策略。其价值在于为AI安全评估提供了可扩展的自动化工具，有助于提升模型能力评估的可靠性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "security",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T03:23:25.220268+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261216-008",
+  "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19157",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T03:22:47.341396+00:00",
+  "collected_at": "2026-12-16T03:22:47.341396+00:00",
+  "summary": "该论文提出 ProSGS，一种基于概率亚网格尺度闭合的时空湍流生成方法，旨在通过概率建模学习亚网格尺度闭合项，从而高效生成高保真湍流场。其核心价值在于将概率机器学习与湍流建模结合，为科学计算中的多尺度模拟提供新思路。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T03:23:25.220236+00:00"
+}
