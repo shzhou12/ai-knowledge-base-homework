@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-019",
+  "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25402",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:47:15.598193+00:00",
+  "collected_at": "2026-12-17T14:47:15.598193+00:00",
+  "summary": "CLAREX 提出了一种面向法律领域的协作式检索框架，通过术语扩展和查询重写，结合基于图的经验记忆来增强法律智能体的检索能力。该方法利用图结构存储和复用历史经验，提升法律查询的准确性和效率，为法律 AI 应用提供了新的检索增强思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T14:47:59.705878+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-007",
+  "title": "Go Contributions in the LLM Era",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://go.dev/blog/llm-era",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-17T14:47:15.212235+00:00",
+  "collected_at": "2026-12-17T14:47:15.212235+00:00",
+  "summary": "该文章探讨了在大型语言模型（LLM）时代，Go 语言社区贡献（如代码生成、工具使用等）的现状与机遇，分析了 LLM 如何影响 Go 生态的开发与协作方式。内容为开发者提供了关于利用 LLM 辅助 Go 项目贡献的实践视角，具有一定的参考价值。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "code-generation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T14:47:59.705849+00:00"
+}

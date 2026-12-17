@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-015",
+  "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25352",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T14:47:15.598182+00:00",
+  "collected_at": "2026-12-17T14:47:15.598182+00:00",
+  "summary": "该文提出将 Prompt Cache 视为 Agent 上下文的第三类组成部分，与 Memory 和 Skills 并列，并命名为 Frames。其核心价值在于为 Agent 上下文管理提供新的架构视角，有助于优化提示复用、降低推理成本并提升多轮交互效率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "prompt-engineering",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T14:47:59.705870+00:00"
+}
