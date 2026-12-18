@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261218-019",
+  "title": "Inference Scaling",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27736",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T14:35:21.267002+00:00",
+  "collected_at": "2026-12-18T14:35:21.267002+00:00",
+  "summary": "该内容来自 arXiv cs.AI，标题为“Inference Scaling”，探讨推理阶段扩展（inference scaling）技术，即通过增加推理时的计算量（如更长思维链、多次采样、搜索等）来提升大语言模型性能。该主题对理解 LLM 推理优化与部署策略具有参考价值，但描述信息有限，具体内容需进一步阅读原文。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T14:35:58.682665+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261218-008",
+  "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27331",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T14:35:21.266968+00:00",
+  "collected_at": "2026-12-18T14:35:21.266968+00:00",
+  "summary": "该论文提出 Agent Arena，一种面向 AI 智能体的大规模随机对照试验评测框架，通过随机化实验设计对智能体行为进行可复现、可统计推断的评估。其核心价值在于将传统 RCT 方法引入 AI 评测，提升评测结果的因果推断能力与可信度，为智能体系统的严谨评估提供新范式。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T14:35:58.682635+00:00"
+}

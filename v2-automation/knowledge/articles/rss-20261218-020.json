@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261218-020",
+  "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27764",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T14:35:21.267006+00:00",
+  "collected_at": "2026-12-18T14:35:21.267006+00:00",
+  "summary": "该论文提出了一种因果健康智能体（Causal Health Agent），能够从可穿戴传感器数据中检测异常，并生成基于证据的因果解释。其核心价值在于将因果推理与证据溯源相结合，提升了健康监测中异常解释的可信度和可操作性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T14:35:58.682667+00:00"
+}

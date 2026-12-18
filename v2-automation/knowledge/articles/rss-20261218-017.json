@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261218-017",
+  "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27668",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T14:35:21.266994+00:00",
+  "collected_at": "2026-12-18T14:35:21.266994+00:00",
+  "summary": "本文对名为 audit-xls 的 AI 代理技能进行了受控研究，该技能用于自动化电子表格审计任务。研究通过对比实验评估了该技能在准确性、效率和可靠性方面的表现，并探讨了治理 AI 构建评估的方法论，为 AI 代理在专业领域的部署与评估提供了实践参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T14:35:58.682660+00:00"
+}

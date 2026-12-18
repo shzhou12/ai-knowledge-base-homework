@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261218-018",
+  "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27692",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T14:35:21.266999+00:00",
+  "collected_at": "2026-12-18T14:35:21.266999+00:00",
+  "summary": "该论文提出 PRISM-DS 框架，旨在为数据科学智能体打通从任务画像到技能获取的闭环，使智能体能够根据任务特征自动识别并学习所需技能。其核心价值在于提升数据科学场景下智能体的任务适配能力与自主性，属于智能体技能学习方向的技术探索。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T14:35:58.682662+00:00"
+}

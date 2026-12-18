@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261218-011",
+  "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27533",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T14:35:21.266977+00:00",
+  "collected_at": "2026-12-18T14:35:21.266977+00:00",
+  "summary": "该论文研究了在有限字母表策略评估中冻结日志策略（logging policy）所带来的成本，分析了离线策略评估中日志策略固定对估计偏差和方差的影响。其价值在于为强化学习和离线评估场景下的策略评估提供了理论洞察，帮助实践者权衡日志策略设计。",
+  "score": 6,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-18T14:35:58.682642+00:00"
+}

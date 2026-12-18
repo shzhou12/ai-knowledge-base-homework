@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261218-013",
+  "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27557",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T14:35:21.266983+00:00",
+  "collected_at": "2026-12-18T14:35:21.266983+00:00",
+  "summary": "该论文提出 Refit 框架，利用大语言模型自动将现有的多智能体路径规划（MAPF）算法适配到新的智能体模型，减少人工重写与调参成本。其价值在于展示了 LLM 驱动的算法迁移与适配能力，可提升 MAPF 算法在新场景下的复用性与部署效率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "multi-agent",
+    "code-generation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T14:35:58.682649+00:00"
+}
