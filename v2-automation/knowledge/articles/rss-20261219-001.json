@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261219-001",
+  "title": "Expanding our safeguards on AI research",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-19T13:45:14.200835+00:00",
+  "collected_at": "2026-12-19T13:45:14.200835+00:00",
+  "summary": "该内容讨论在 AI 研究领域扩展安全防护措施，核心在于通过更严格的访问控制、审查机制和风险评估来降低前沿 AI 研究被滥用的风险。其价值在于为研究机构和企业提供可落地的 AI 安全治理思路，平衡开放研究与风险防控。",
+  "score": 6,
+  "tags": [
+    "security",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T13:45:55.714237+00:00"
+}

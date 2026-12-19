@@ -1,0 +1,20 @@
+{
+  "id": "github-20261219-010",
+  "title": "Ebony-Vinyl/dsh-our-free-model",
+  "source": "github",
+  "source_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+  "author": "Ebony-Vinyl",
+  "published_at": "2026-12-19T13:44:04Z",
+  "collected_at": "2026-12-19T13:45:09.994990+00:00",
+  "summary": "该项目是一个本地 AI 路由网关与 Agent 客户端接管工具，通过复用各客户端登录态，将 170+ 家模型额度统一接入本地 Agent，并提供 OpenAI/Anthropic 兼容接口、多账号路由、签到、余额与请求报表管理。同时支持智能模型选择、长期记忆以及一键部署开源本地对话/TTS/生图/视频模型，旨在实现免费、不限量地使用前沿模型并简化多模型管理。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "agent",
+    "deployment",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T13:45:55.714218+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261219-013",
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/diffusersjs",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-19T13:45:14.952585+00:00",
+  "collected_at": "2026-12-19T13:45:14.952585+00:00",
+  "summary": "Diffusers.js 是 Hugging Face 推出的浏览器端扩散模型库，支持在本地直接生成图像、视频和音乐，无需服务器端推理。其核心价值在于将生成式 AI 能力完全迁移到客户端，实现隐私保护、低延迟和离线可用，降低了部署门槛。",
+  "score": 8,
+  "tags": [
+    "deployment",
+    "vision",
+    "audio"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T13:45:55.714276+00:00"
+}
