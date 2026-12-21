@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261221-006",
+  "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29645",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T17:27:18.854827+00:00",
+  "collected_at": "2026-12-21T17:27:18.854827+00:00",
+  "summary": "NVIDIA Labs 提出 NOCA（Open Computer Agent），旨在实现安全、可扩展的计算机使用智能体。该工作聚焦于让 AI 代理可靠地操作计算机环境，同时兼顾安全性与规模化部署，为计算机使用类智能体的实际应用提供了技术框架。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "security",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T17:27:54.983917+00:00"
+}

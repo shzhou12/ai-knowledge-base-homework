@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261221-016",
+  "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29781",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T17:27:18.854876+00:00",
+  "collected_at": "2026-12-21T17:27:18.854876+00:00",
+  "summary": "该论文提出 Amnesic Orchestration 框架，在严格受限的 token 预算下，通过多模型智能体编排进行数学发现，探索了记忆遗忘机制与多模型协作在推理任务中的效率优化。其价值在于为资源受限场景下的 agentic 数学推理提供了可复用的编排策略与评估视角。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "reasoning",
+    "llm",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T17:27:54.983950+00:00"
+}

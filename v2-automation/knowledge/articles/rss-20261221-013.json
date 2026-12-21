@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261221-013",
+  "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29747",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T17:27:18.854863+00:00",
+  "collected_at": "2026-12-21T17:27:18.854863+00:00",
+  "summary": "该论文研究通过强化学习与可验证奖励（RLVR）提升的数学推理能力能否在不同模型间迁移，提出“Delta Steering”方法，即利用模型微调前后的参数差异来引导其他模型的推理行为。其价值在于探索推理能力跨模型复用的可行性，为低成本提升模型数学推理性能提供新思路。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "fine-tuning",
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T17:27:54.983942+00:00"
+}

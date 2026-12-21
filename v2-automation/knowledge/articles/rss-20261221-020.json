@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261221-020",
+  "title": "Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29807",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T17:27:18.854899+00:00",
+  "collected_at": "2026-12-21T17:27:18.854899+00:00",
+  "summary": "该论文提出置信度协调框架，用于长时程任务的自适应分解与执行，通过动态评估子任务置信度来优化任务规划与资源分配。其核心价值在于提升智能体在复杂多步任务中的鲁棒性和执行效率，为LLM智能体规划提供新思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "multi-agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T17:27:54.983963+00:00"
+}
