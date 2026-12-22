@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-020",
+  "title": "Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31800",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:28:31.778798+00:00",
+  "collected_at": "2026-12-22T15:28:31.778798+00:00",
+  "summary": "该论文针对基于像素输入的持续机器人学习中的可塑性丧失问题，提出使用 Stiefel 约束优化来保持网络的可塑性。通过将参数约束在 Stiefel 流形上，该方法在持续学习过程中维持表征的多样性和适应性，从而缓解灾难性遗忘并提升长期学习性能。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T15:29:15.210333+00:00"
+}

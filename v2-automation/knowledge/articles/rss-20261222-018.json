@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-018",
+  "title": "Prompt Injection That Survives Recovery in LLM Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31782",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:28:31.778793+00:00",
+  "collected_at": "2026-12-22T15:28:31.778793+00:00",
+  "summary": "该论文研究了LLM智能体中的提示注入攻击，重点探讨了攻击在智能体恢复机制（如状态回滚或错误处理）后仍能持续存在的现象，揭示了现有防御措施的局限性。其价值在于揭示了智能体安全中的一个关键漏洞，为设计更鲁棒的防御策略提供了重要参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "security",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T15:29:15.210327+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-001",
+  "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31364",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:28:31.778693+00:00",
+  "collected_at": "2026-12-22T15:28:31.778693+00:00",
+  "summary": "该论文探讨了材料科学领域对人工智能的抵抗性，将其比喻为AI时代的“城堡要塞”，分析了材料科学中阻碍AI应用的内在挑战（如数据稀缺、复杂物理约束、实验验证困难等）。文章可能提出了应对策略或评估框架，为理解AI在材料科学中的局限与机遇提供了系统性视角。",
+  "score": 6,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T15:29:15.210267+00:00"
+}

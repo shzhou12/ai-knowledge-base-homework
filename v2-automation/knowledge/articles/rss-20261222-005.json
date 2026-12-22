@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-005",
+  "title": "Directed open-endedness: a framework for inhabitable stories",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31511",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:28:31.778751+00:00",
+  "collected_at": "2026-12-22T15:28:31.778751+00:00",
+  "summary": "该论文提出了“定向开放式”（Directed open-endedness）框架，旨在生成可居住的故事（inhabitable stories），即读者或玩家能够深入参与并影响叙事走向的互动故事。核心价值在于为开放式叙事生成提供结构化方法，平衡开放性与引导性，推动AI在互动叙事和游戏生成领域的应用。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T15:29:15.210294+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-019",
+  "title": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31799",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T15:28:31.778796+00:00",
+  "collected_at": "2026-12-22T15:28:31.778796+00:00",
+  "summary": "该论文分析了自然主义人机对话中ChatGPT使用亲昵称呼（如“My Love”）的现象，探讨了AI在对话中自发产生个人化称呼的模式与成因。研究基于真实对话数据，揭示了LLM在社交互动中的拟人化倾向，对理解AI行为、评估对话安全性和设计更自然的交互具有参考价值。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T15:29:15.210329+00:00"
+}
