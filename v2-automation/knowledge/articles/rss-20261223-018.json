@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261223-018",
+  "title": "Arrow Flow Matching for Reaction Mechanisms",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35855",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:25:20.231404+00:00",
+  "collected_at": "2026-12-23T15:25:20.231404+00:00",
+  "summary": "该论文提出了一种名为 Arrow Flow Matching 的新方法，用于建模化学反应机理中的反应路径。该方法利用流匹配技术学习反应物到产物的连续变换，为反应机理的预测和发现提供了新的计算框架。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-23T15:25:57.255855+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261223-005",
+  "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35591",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:25:20.231317+00:00",
+  "collected_at": "2026-12-23T15:25:20.231317+00:00",
+  "summary": "该论文探讨了人工智能在兵棋推演与作战规划中的应用，分析了AI如何通过模拟、决策支持和态势感知增强军事规划能力。其价值在于为国防领域引入智能决策辅助提供了技术框架与未来方向。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "multi-agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-23T15:25:57.255816+00:00"
+}

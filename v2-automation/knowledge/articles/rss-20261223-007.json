@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261223-007",
+  "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35709",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:25:20.231363+00:00",
+  "collected_at": "2026-12-23T15:25:20.231363+00:00",
+  "summary": "该论文提出 HERMES，一个用于日内预测的预训练基础模型，旨在通过大规模预训练提升金融高频时间序列的预测能力。其核心价值在于将基础模型范式引入日内交易场景，为量化金融中的短期预测提供通用且可迁移的解决方案。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-23T15:25:57.255822+00:00"
+}

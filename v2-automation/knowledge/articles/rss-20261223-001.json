@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261223-001",
+  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://news.ycombinator.com/item?id=51016411",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-23T15:25:19.917793+00:00",
+  "collected_at": "2026-12-23T15:25:19.917793+00:00",
+  "summary": "Cloudflare 的 Responsible AI 页面删除了此前“不会用客户数据训练 LLM”的承诺，反映出 AI 服务商在数据使用政策上的重要变化。该内容提醒开发者和企业用户关注云服务商的训练数据条款，评估自身数据隐私与合规风险。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "security",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-23T15:25:57.255788+00:00"
+}

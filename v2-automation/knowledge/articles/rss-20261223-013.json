@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261223-013",
+  "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35766",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:25:20.231386+00:00",
+  "collected_at": "2026-12-23T15:25:20.231386+00:00",
+  "summary": "该论文介绍了TOBA Aksara，一个专门用于阅读传统文字（如巴塔克文等）的语言模型，通过针对特定文字系统的训练，使模型能够识别和转录传统脚本。其价值在于展示了语言模型在低资源、非拉丁文字场景下的应用潜力，有助于文化遗产的数字化保存。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "vision",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-23T15:25:57.255842+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261223-017",
+  "title": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35844",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:25:20.231400+00:00",
+  "collected_at": "2026-12-23T15:25:20.231400+00:00",
+  "summary": "该论文提出一种通过自然语言搜索程序化策略的方法，让智能体在语言层面进行推理规划、在代码层面执行动作，从而提升策略的可解释性与泛化能力。其核心价值在于将 LLM 的语言推理能力与程序化策略搜索相结合，为构建可验证、可复用的智能体策略提供了新思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "code-generation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-23T15:25:57.255852+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261223-016",
+  "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35823",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:25:20.231397+00:00",
+  "collected_at": "2026-12-23T15:25:20.231397+00:00",
+  "summary": "该论文提出 BRIDGE 框架，利用脑区身份引导的专家路由机制，为大语言模型驱动的自适应图学习提供更精细的专家选择策略。其核心价值在于将脑区功能分区思想引入 MoE 路由，提升图结构建模与 LLM 协同的自适应能力。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-23T15:25:57.255850+00:00"
+}

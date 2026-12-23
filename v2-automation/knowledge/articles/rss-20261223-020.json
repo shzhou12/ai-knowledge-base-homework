@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261223-020",
+  "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35873",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:25:20.231415+00:00",
+  "collected_at": "2026-12-23T15:25:20.231415+00:00",
+  "summary": "该论文指出当前对思维链（Chain-of-Thought）可控性的评估存在“欠激发”（underelicited）问题，即现有评测方法未能充分激发模型的可控推理能力，导致评估结果可能低估或误判模型表现。其价值在于揭示了 CoT 可控性评测中的方法论缺陷，并为设计更严谨、更具激发性的评估协议提供了方向。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation",
+    "llm",
+    "prompt-engineering"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-23T15:25:57.255860+00:00"
+}

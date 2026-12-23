@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261223-010",
+  "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35735",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:25:20.231375+00:00",
+  "collected_at": "2026-12-23T15:25:20.231375+00:00",
+  "summary": "该论文探讨了面向智能体 AI（Agentic AI）的数据上下文意义问题，提出需要从更广泛的视角理解数据上下文如何影响智能体的决策与行为。其价值在于为智能体系统的数据设计、上下文建模与评估提供了概念框架，有助于提升智能体在复杂任务中的可靠性与可解释性。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-23T15:25:57.255831+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261223-006",
+  "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.35695",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-23T15:25:20.231356+00:00",
+  "collected_at": "2026-12-23T15:25:20.231356+00:00",
+  "summary": "该论文提出CoPack-Agents，针对多AI智能体共置场景下的内存管理问题，设计零交换内存回收机制与阶段感知的KV缓存调度策略，以提升推理效率并降低延迟。其核心价值在于为多智能体部署提供系统级优化方案，减少内存交换开销并改善资源利用率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-23T15:25:57.255819+00:00"
+}
