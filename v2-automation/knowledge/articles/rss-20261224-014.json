@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261224-014",
+  "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.38033",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:18:33.052463+00:00",
+  "collected_at": "2026-12-24T15:18:33.052463+00:00",
+  "summary": "该论文提出一种面向基于LLM的Web智能体的交互感知DOM过滤方法，超越传统基于标记的简化方式，通过识别页面中真正可交互的元素来压缩和净化输入给模型的DOM内容。其价值在于降低上下文噪声与token开销，提升Web智能体在真实网页环境中的定位与操作准确率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:19:10.546892+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261224-009",
+  "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.37911",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:18:33.052440+00:00",
+  "collected_at": "2026-12-24T15:18:33.052440+00:00",
+  "summary": "该论文提出 SHARP 框架，将结构化分层智能体推理应用于公司债券定价，通过分层分解与多智能体协作提升复杂金融定价任务的推理能力。其价值在于把 agentic reasoning 引入固定收益定价场景，展示了 LLM 智能体在专业金融决策中的落地潜力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "multi-agent",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:19:10.546877+00:00"
+}

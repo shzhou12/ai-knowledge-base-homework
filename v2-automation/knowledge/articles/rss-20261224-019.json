@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261224-019",
+  "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.38062",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:18:33.052484+00:00",
+  "collected_at": "2026-12-24T15:18:33.052484+00:00",
+  "summary": "该论文提出 SMASH 方法，将智能体会话中的交互记录建模为超图结构，从中抽取结构化记忆，以支持智能体在长程任务中的记忆组织与检索。其价值在于为智能体记忆管理提供了一种超越简单向量检索的结构化表示方案，有助于提升多轮交互场景下的上下文利用效率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:19:10.546908+00:00"
+}

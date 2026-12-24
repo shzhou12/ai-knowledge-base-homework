@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261224-015",
+  "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.38043",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:18:33.052467+00:00",
+  "collected_at": "2026-12-24T15:18:33.052467+00:00",
+  "summary": "该论文提出 Social Lens 框架，用于在社交推理游戏（如狼人杀）中模拟并基准测试语言模型的社会行为。其核心价值在于为评估 LLM 的社交推理、欺骗与协作能力提供了可复现的标准化测试环境。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "multi-agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:19:10.546895+00:00"
+}

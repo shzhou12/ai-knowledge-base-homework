@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261224-008",
+  "title": "Reveal Policies in Diffusion Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.37904",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:18:33.052435+00:00",
+  "collected_at": "2026-12-24T15:18:33.052435+00:00",
+  "summary": "该论文探讨了扩散语言模型（Diffusion Language Models）中的策略揭示问题，分析了模型在生成过程中隐含的策略行为及其对生成质量的影响。研究提供了对扩散语言模型内部机制的新见解，有助于改进模型的可控性和可解释性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:19:10.546875+00:00"
+}

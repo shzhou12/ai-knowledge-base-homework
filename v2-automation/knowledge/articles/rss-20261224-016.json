@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261224-016",
+  "title": "Pseudonymized entity resolution with large language models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.38044",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:18:33.052471+00:00",
+  "collected_at": "2026-12-24T15:18:33.052471+00:00",
+  "summary": "该论文探讨利用大语言模型进行匿名化实体解析，即在保护隐私的前提下识别和匹配不同数据源中的同一实体。其核心价值在于将LLM的语义理解能力引入实体解析任务，同时通过匿名化处理降低敏感信息泄露风险，为隐私敏感场景下的数据整合提供了可行方案。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:19:10.546898+00:00"
+}

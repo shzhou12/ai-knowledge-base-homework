@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261224-005",
+  "title": "Rethinking Abstraction in AI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.37879",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T15:18:33.052419+00:00",
+  "collected_at": "2026-12-24T15:18:33.052419+00:00",
+  "summary": "该内容来自 arXiv cs.AI，标题为《Rethinking Abstraction in AI》，但未提供摘要或正文，无法确认其具体技术内容。从标题看，可能探讨 AI 系统中抽象表示与抽象层次的理论或方法反思，属于概念性/理论性讨论，需获取全文才能评估其实际价值。",
+  "score": 5,
+  "tags": [
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T15:19:10.546862+00:00"
+}
