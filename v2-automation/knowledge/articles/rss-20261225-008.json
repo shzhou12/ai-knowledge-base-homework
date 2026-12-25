@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-008",
+  "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39836",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:23:29.781983+00:00",
+  "collected_at": "2026-12-25T15:23:29.781983+00:00",
+  "summary": "该论文提出跨领域基准测试，检验AI扩展定律（scaling laws）能否外推至性能退化曲线（retrograde performance curves），即模型规模增大后性能反而下降的现象。研究通过多领域实验评估扩展定律的预测可靠性，为模型规模选择与部署决策提供实证依据。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T15:24:10.042373+00:00"
+}

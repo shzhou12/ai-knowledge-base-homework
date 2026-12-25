@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-014",
+  "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39938",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:23:29.782001+00:00",
+  "collected_at": "2026-12-25T15:23:29.782001+00:00",
+  "summary": "该论文提出OOCO框架，在离散符号流形上进行目标导向的内容优化，旨在通过优化离散符号表示来提升内容生成或决策任务的效果。其核心价值在于将内容优化问题形式化为流形上的目标导向搜索，为符号推理和内容生成提供了一种新的技术路径。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T15:24:10.042385+00:00"
+}

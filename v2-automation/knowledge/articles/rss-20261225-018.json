@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261225-018",
+  "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40075",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:23:29.782012+00:00",
+  "collected_at": "2026-12-25T15:23:29.782012+00:00",
+  "summary": "QuickGameBench 是一个用于评估实时感知、思考与行动 AI 系统的基准测试，聚焦于需要低延迟决策的交互式游戏场景。该工作为具身智能体和实时多模态系统提供了标准化的评测框架，有助于推动感知-决策-行动闭环能力的量化比较与改进。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "agent",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T15:24:10.042394+00:00"
+}

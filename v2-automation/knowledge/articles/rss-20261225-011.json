@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-011",
+  "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39857",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:23:29.781993+00:00",
+  "collected_at": "2026-12-25T15:23:29.781993+00:00",
+  "summary": "该论文提出 GRAM 框架，将图感知与关系条件化机制引入多模态检索，用于知识图谱增强生成（KG-augmented generation）场景。其核心价值在于利用知识图谱的结构与关系信息提升多模态检索的准确性与相关性，从而改善生成质量。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T15:24:10.042379+00:00"
+}

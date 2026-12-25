@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-005",
+  "title": "Safe Automated Research",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39815",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:23:29.781969+00:00",
+  "collected_at": "2026-12-25T15:23:29.781969+00:00",
+  "summary": "该内容来自 arXiv cs.AI，标题为“Safe Automated Research”，探讨自动化研究中的安全问题。由于缺乏具体描述，其核心价值在于提出安全自动化研究的框架或方法，对 AI 安全与自动化研究领域有参考意义。",
+  "score": 5,
+  "tags": [
+    "security",
+    "agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T15:24:10.042364+00:00"
+}

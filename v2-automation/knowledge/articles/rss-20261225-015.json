@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-015",
+  "title": "Inference-Time Attention Manipulation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39943",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T15:23:29.782004+00:00",
+  "collected_at": "2026-12-25T15:23:29.782004+00:00",
+  "summary": "该内容来自 arXiv cs.AI，标题为《Inference-Time Attention Manipulation》，探讨在推理阶段对注意力机制进行操纵的技术。由于缺乏详细描述，其核心价值可能在于无需重新训练即可动态调整模型注意力，从而提升推理效率或可控性，但具体方法与应用尚不明确。",
+  "score": 5,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T15:24:10.042387+00:00"
+}
