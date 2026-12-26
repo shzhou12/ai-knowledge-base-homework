@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261226-001",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-26T14:36:47.017297+00:00",
+  "collected_at": "2026-12-26T14:36:47.017297+00:00",
+  "summary": "Hugging Face 博客介绍了 LFM3 模型配合 DFlash2 草稿模型（drafter）在笔记本和手机端实现最高 4.5 倍推理加速的方案，核心是借助投机解码（speculative decoding）类技术降低端侧 LLM 生成延迟。该内容对关注端侧部署与推理优化的工程师具有实用参考价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-26T14:37:22.096285+00:00"
+}
