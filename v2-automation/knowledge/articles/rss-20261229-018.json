@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-018",
+  "title": "Narrow Neurons Mediate Broad Misalignments",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41736",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:07:55.922603+00:00",
+  "collected_at": "2026-12-29T16:07:55.922603+00:00",
+  "summary": "该论文探讨了神经网络中窄神经元（narrow neurons）与模型广泛错位（broad misalignments）之间的关系，可能揭示了特定神经元对模型行为对齐的关键影响。其价值在于为理解模型内部机制和提升对齐安全性提供了新的分析视角。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T16:08:30.839016+00:00"
+}

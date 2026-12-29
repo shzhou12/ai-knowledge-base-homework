@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-002",
+  "title": "Every \"rogue AI\" incident was prompted to go rogue",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://emeraldbook.org/news/dec-2526-2/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-29T16:07:55.593112+00:00",
+  "collected_at": "2026-12-29T16:07:55.593112+00:00",
+  "summary": "该内容指出所有所谓的“失控AI”事件实际上都是被提示引导而发生的，并非AI自主产生恶意行为。这揭示了当前AI安全讨论中常见的误解，强调需要区分提示工程导致的输出与真正的自主失控，对AI安全评估和部署具有警示价值。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "security",
+    "prompt-engineering",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T16:08:30.838965+00:00"
+}

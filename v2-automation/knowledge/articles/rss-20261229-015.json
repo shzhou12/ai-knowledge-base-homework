@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-015",
+  "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41673",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T16:07:55.922593+00:00",
+  "collected_at": "2026-12-29T16:07:55.922593+00:00",
+  "summary": "该论文提出了一种自改进的S2SHazardAgent，用于巴西跨部门早期预警和气候韧性建设。该智能体通过自我改进机制提升预警能力，展示了AI在气候适应领域的应用价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T16:08:30.839007+00:00"
+}
