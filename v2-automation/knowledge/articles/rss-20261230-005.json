@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-005",
+  "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45506",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T15:42:11.731866+00:00",
+  "collected_at": "2026-12-30T15:42:11.731866+00:00",
+  "summary": "该论文指出企业级智能体评估中，LLM 评判器的标注标签本身可能存在偏差，不能直接视为真实标准。文章重新审视了评估方法，提出更可靠的评判器评估框架，对于提升智能体部署的评估质量具有实践价值。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T15:42:47.971615+00:00"
+}

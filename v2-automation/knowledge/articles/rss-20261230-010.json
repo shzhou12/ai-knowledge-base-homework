@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-010",
+  "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45601",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T15:42:11.731887+00:00",
+  "collected_at": "2026-12-30T15:42:11.731887+00:00",
+  "summary": "该论文提出 Cetus 框架，用于在资源受限的异构环境中优化多租户混合专家（MoE）模型的部署决策，以提升能效。其核心价值在于为多租户场景下的 MoE 部署提供了系统性的决策方法，有助于在有限资源下平衡性能与能耗。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T15:42:47.971630+00:00"
+}
