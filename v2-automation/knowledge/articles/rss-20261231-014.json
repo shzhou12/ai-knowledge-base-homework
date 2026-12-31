@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261231-014",
+  "title": "A Mathematical Theory of AI Flow for Communication",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47569",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:55:08.321763+00:00",
+  "collected_at": "2026-12-31T15:55:08.321763+00:00",
+  "summary": "该论文提出了一个面向通信的AI流数学理论，旨在为AI驱动的通信系统建立形式化分析框架。其核心价值在于为AI通信中的信息流、资源分配和性能优化提供理论基础，有助于推动智能通信网络的设计与评估。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-31T15:55:48.126894+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261231-001",
+  "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47202",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:55:08.321682+00:00",
+  "collected_at": "2026-12-31T15:55:08.321682+00:00",
+  "summary": "该论文探讨了面向材料模拟的智能体AI（Agentic AI）的基准测试、技能与工作流，旨在评估和提升AI智能体在材料科学模拟任务中的表现。其核心价值在于为材料模拟领域提供系统化的智能体评估框架和可复用的工作流方法，推动AI在科学计算中的实际应用。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T15:55:48.126833+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261231-019",
+  "title": "Disagreement Is Enough: Training Cascade Routers Without Labels or Frontier Calls",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47695",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:55:08.321777+00:00",
+  "collected_at": "2026-12-31T15:55:08.321777+00:00",
+  "summary": "该论文提出一种无需标签或前沿模型调用即可训练级联路由器的方法，利用不同模型间的分歧信号作为监督，降低路由训练成本。其价值在于为LLM级联部署提供低成本、可扩展的路由优化方案。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T15:55:48.126905+00:00"
+}

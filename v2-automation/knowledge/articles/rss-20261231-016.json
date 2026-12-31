@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261231-016",
+  "title": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47611",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:55:08.321768+00:00",
+  "collected_at": "2026-12-31T15:55:08.321768+00:00",
+  "summary": "该论文提出一种在生成被中断后通过“回合起始重置”（Turn-Start Reset）机制对模型内部状态进行旁路、抑制或放大的方法，实现对中断生成过程的机制性控制。其价值在于为 LLM 生成的可控性与可解释性提供了细粒度的干预手段，适用于需要精确控制续写行为的场景。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-31T15:55:48.126899+00:00"
+}

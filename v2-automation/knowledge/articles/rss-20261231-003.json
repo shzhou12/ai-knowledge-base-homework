@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261231-003",
+  "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47207",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:55:08.321722+00:00",
+  "collected_at": "2026-12-31T15:55:08.321722+00:00",
+  "summary": "该论文提出将临床指南转化为可执行图结构，以增强大语言模型在急性髓系白血病决策中的推理能力。通过显式编码指南逻辑，模型能够遵循结构化路径进行诊断和治疗选择，提升了决策的准确性与可解释性。该方法为LLM在医疗等高风险领域的可靠应用提供了新思路。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T15:55:48.126854+00:00"
+}

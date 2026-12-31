@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261231-017",
+  "title": "Learning the dynamics of clinical trajectories during hospitalization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47620",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:55:08.321771+00:00",
+  "collected_at": "2026-12-31T15:55:08.321771+00:00",
+  "summary": "该论文提出了一种学习住院期间临床轨迹动态的方法，旨在建模患者病情随时间的演变模式。其核心价值在于利用机器学习技术从纵向临床数据中捕捉动态变化，为临床决策支持和预后预测提供更精准的分析工具。",
+  "score": 6,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T15:55:48.126901+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261231-015",
+  "title": "An Improved Nutcracker Optimization Algorithm with Competitive and Cooperative Strategies for Constrained Optimization Problems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47599",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:55:08.321766+00:00",
+  "collected_at": "2026-12-31T15:55:08.321766+00:00",
+  "summary": "该论文提出了一种改进的Nutcracker优化算法，通过引入竞争与合作策略来增强算法在约束优化问题中的搜索能力与收敛性能。其核心价值在于为约束优化提供了一种新的元启发式求解思路，并可能通过策略协同提升解的质量与鲁棒性。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T15:55:48.126897+00:00"
+}

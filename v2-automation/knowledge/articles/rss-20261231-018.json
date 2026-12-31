@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261231-018",
+  "title": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47670",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:55:08.321774+00:00",
+  "collected_at": "2026-12-31T15:55:08.321774+00:00",
+  "summary": "该论文探讨在生产级混合整数规划（MIP）求解器中引入 LLM 引导的算法开发流程，利用大语言模型辅助算法设计、代码生成与调优，将 LLM 能力落地到工业级优化求解场景。其价值在于展示了 LLM 与专业数值优化工具结合的工程可行性与实际部署经验。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "code-generation",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-31T15:55:48.126903+00:00"
+}

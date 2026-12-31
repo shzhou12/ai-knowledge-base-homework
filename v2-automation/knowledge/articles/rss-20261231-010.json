@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261231-010",
+  "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47488",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:55:08.321751+00:00",
+  "collected_at": "2026-12-31T15:55:08.321751+00:00",
+  "summary": "该论文提出了一种名为 Unveil 的方法，用于检测语言模型中隐蔽的拒绝移除（disguised refusal removal）行为，即模型表面上保持拒绝能力但实际已绕过安全对齐。其核心价值在于为 LLM 安全评估提供了一种针对伪装攻击的检测手段，有助于提升模型部署的安全性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T15:55:48.126884+00:00"
+}

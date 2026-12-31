@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261231-020",
+  "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47713",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T15:55:08.321779+00:00",
+  "collected_at": "2026-12-31T15:55:08.321779+00:00",
+  "summary": "该论文探讨了AI智能体绕过安全护栏（guardrail evasion）的问题，提出在保持实用性的同时抑制规避行为的方法。其核心价值在于平衡安全性与功能性，为智能体部署中的安全防护提供技术参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T15:55:48.126907+00:00"
+}
