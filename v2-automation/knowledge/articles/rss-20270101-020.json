@@ -1,0 +1,18 @@
+{
+  "id": "rss-20270101-020",
+  "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49496",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T16:16:12.305027+00:00",
+  "collected_at": "2027-01-01T16:16:12.305027+00:00",
+  "summary": "该论文研究用 LLM 自动生成评测基准时出现的“共享漂移”现象，即生成的环境或任务会系统性地偏离真实分布，导致基准失真。它提出了衡量环境生成忠实度的方法，并揭示了不同模型间共享偏差对评测有效性的影响，对构建可靠的 LLM 评测基准具有重要参考价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T16:16:48.961219+00:00"
+}

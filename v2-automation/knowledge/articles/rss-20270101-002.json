@@ -1,0 +1,18 @@
+{
+  "id": "rss-20270101-002",
+  "title": "SpaceX used Anthropic AI to train Grok",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "author": "Hacker News (Best)",
+  "published_at": "2027-01-01T16:16:11.925809+00:00",
+  "collected_at": "2027-01-01T16:16:11.925809+00:00",
+  "summary": "该内容报道了SpaceX利用Anthropic的AI技术来训练Grok模型，涉及跨公司AI技术合作与模型训练实践。其价值在于展示了大型语言模型训练中可能采用的外部技术辅助方式，为AI工程化应用提供了案例参考。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T16:16:48.961167+00:00"
+}

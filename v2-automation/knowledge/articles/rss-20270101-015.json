@@ -1,0 +1,18 @@
+{
+  "id": "rss-20270101-015",
+  "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49391",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T16:16:12.305007+00:00",
+  "collected_at": "2027-01-01T16:16:12.305007+00:00",
+  "summary": "该论文提出结合扩散模型、动作分块（action chunking）与噪声控制来模仿人类鼠标移动轨迹，用于生成更自然、拟人化的光标行为。其价值在于为自动化代理、人机交互仿真和反机器人检测规避等场景提供更逼真的行为生成方法。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T16:16:48.961203+00:00"
+}
